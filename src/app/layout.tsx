@@ -31,10 +31,28 @@ const jetbrainsMono = localFont({
   fallback: ['ui-monospace', 'Consolas', 'monospace'],
 })
 
+const SITE_URL    = (process.env.SITE_URL ?? 'https://flowtech.africa').replace(/\/+$/, '')
+const TITLE       = 'FlowTech Africa - Your Business Solutions Partner'
+const DESCRIPTION = 'Proudly South African, Level 1 B-BBEE ICT partner with 20+ years of experience. AI & analytics, cloud, cybersecurity, modern workplace, networking and licensing, tailored to your business.'
+
 export const metadata: Metadata = {
-  title:       'FlowTech Africa - Your Business Solutions Partner',
-  description: 'Enterprise cloud, cybersecurity, managed IT services, and network connectivity across 14 African countries. ISO 27001 certified. 500+ clients.',
-  keywords:    'ICT South Africa, managed IT services Africa, cloud Africa, cybersecurity Africa, FlowTech',
+  metadataBase: new URL(SITE_URL),
+  title:       TITLE,
+  description: DESCRIPTION,
+  keywords:    'ICT South Africa, managed IT services, cloud, cybersecurity, AI analytics, Microsoft licensing, Pretoria, B-BBEE Level 1, FlowTech Africa',
+  openGraph: {
+    type:        'website',
+    locale:      'en_ZA',
+    url:         '/',
+    siteName:    'FlowTech Africa',
+    title:       TITLE,
+    description: DESCRIPTION,
+  },
+  twitter: {
+    card:        'summary_large_image',
+    title:       TITLE,
+    description: DESCRIPTION,
+  },
 }
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

@@ -112,7 +112,6 @@ export async function POST(req: NextRequest) {
       success: true,
       data: { id: enquiry.id },
       warning: 'Your enquiry was received, but our notification email is temporarily unavailable. Our team will still see it.',
-      emailError: 'MISSING_CONFIG: ' + missingMailConfig().join(', '),
     })
   }
 
@@ -126,7 +125,7 @@ export async function POST(req: NextRequest) {
 
   const html = '<div style="font-family:Arial,sans-serif;max-width:600px;margin:0 auto;background:#F0EDF8;padding:32px 16px">'
     + '<div style="background:linear-gradient(135deg,#08050F,#1A0A38);border-radius:20px 20px 0 0;padding:36px 40px;text-align:center">'
-    + '<img src="https://www.flowtech.africa/wp-content/uploads/2022/05/FlowTech-Africa-Logo-1024x234.png" alt="FlowTech Africa" style="height:55px;width:auto;display:block;margin:0 auto 20px" />'
+    + '<img src="' + (cleanEnv('SITE_URL') ?? 'https://flowtech.africa').replace(/\/+$/, '') + '/logo-light.png" alt="FlowTech Africa" style="height:55px;width:auto;display:block;margin:0 auto 20px" />'
     + '<h1 style="color:white;margin:0;font-size:22px;font-weight:700">New Website Enquiry</h1>'
     + '<p style="color:rgba(255,255,255,0.5);margin:8px 0 0;font-size:13px">Submitted via FlowTech Africa website</p>'
     + '</div>'
@@ -154,7 +153,7 @@ export async function POST(req: NextRequest) {
     + '<p style="font-size:12px;margin:6px 0"><a href="mailto:michellef@flowtech.africa" style="color:#E8401A;text-decoration:none">michellef@flowtech.africa</a></p>'
     + '<p style="color:rgba(255,255,255,0.55);font-size:12px;margin:6px 0">www.flowtech.africa</p>'
     + '<hr style="border:none;border-top:1px solid rgba(255,255,255,0.06);margin:20px 0"/>'
-    + '<p style="color:rgba(255,255,255,0.2);font-size:11px;margin:0">' + new Date().getFullYear() + ' FlowTech Africa (Pty) Ltd. All rights reserved. | ISO 27001 | B-BBEE L1 | COBIT 5</p>'
+    + '<p style="color:rgba(255,255,255,0.2);font-size:11px;margin:0">' + new Date().getFullYear() + ' FlowTech Africa (Pty) Ltd. All rights reserved. | Level 1 B-BBEE</p>'
     + '</div>'
     + '<p style="text-align:center;color:rgba(0,0,0,0.3);font-size:11px;margin-top:20px">This email was automatically generated from the FlowTech Africa website contact form.</p>'
     + '</div>'
@@ -178,7 +177,6 @@ export async function POST(req: NextRequest) {
       success: true,
       data: { id: enquiry.id },
       warning: 'Your enquiry was received, but we could not send the notification email. Our team can still see it on the dashboard.',
-      emailError: `${(error as { code?: string })?.code ?? 'ERROR'} ${(error as { responseCode?: number })?.responseCode ?? ''}`.trim(),
     })
   }
 }
