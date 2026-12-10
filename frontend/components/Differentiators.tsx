@@ -20,7 +20,7 @@ export default function Differentiators() {
       <Container>
         <SectionHeader
           eyebrow="The FlowTech Difference"
-          title={<>We start with <span className="bg-gradient-to-r from-brand-600 to-accent-500 bg-clip-text text-transparent">you</span>, not a catalogue.</>}
+          title={<>We start with <span className="bg-gradient-to-r from-brand-600 to-sky-500 bg-clip-text text-transparent">you</span>, not a catalogue.</>}
           subtitle="Off-the-shelf catalogues overwhelm without insight. We map your challenges first, then build technology that adapts, scales and stays yours."
         />
 
@@ -60,7 +60,7 @@ export default function Differentiators() {
             <p className="text-sm leading-relaxed text-ink-500">Pretoria-based experts backed by partnerships with Microsoft, Cisco, Dell, HPE and more.</p>
           </motion.div>
 
-          <motion.div {...reveal(4)} className={`${tile} md:col-span-2 border-transparent bg-gradient-to-br from-brand-600 to-accent-500 text-white`}>
+          <motion.div {...reveal(4)} className={`${tile} md:col-span-2 border-transparent bg-gradient-to-br from-brand-600 to-sky-500 text-white`}>
             <div className="mb-4 flex h-11 w-11 items-center justify-center rounded-control bg-white/20" aria-hidden="true"><Compass size={20} /></div>
             <h3 className="mb-2 font-display text-lg font-bold">Start with a Discovery Workshop</h3>
             <p className="mb-4 text-sm leading-relaxed text-white/85">A half-day session to map your needs and priorities, before a single rand is spent.</p>

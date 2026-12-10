@@ -29,7 +29,7 @@ export default function Loader() {
         />
       </div>
       <div aria-hidden="true" className="h-0.5 w-[220px] overflow-hidden rounded-full bg-brand-600/10">
-        <div className="h-full animate-[loadBar_2s_cubic-bezier(.4,0,.2,1)_forwards] rounded-full bg-gradient-to-r from-brand-600 to-accent-500" />
+        <div className="h-full animate-[loadBar_2s_cubic-bezier(.4,0,.2,1)_forwards] rounded-full bg-gradient-to-r from-brand-600 to-sky-500" />
       </div>
     </div>
   )

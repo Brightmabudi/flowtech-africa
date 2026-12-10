@@ -64,7 +64,7 @@ export default function Solutions() {
         <SectionHeader
           align="center"
           eyebrow="Our Solutions"
-          title={<>Built for Africa.<br /><span className="bg-gradient-to-r from-brand-600 to-accent-500 bg-clip-text text-transparent">Trusted Globally.</span></>}
+          title={<>Built for Africa.<br /><span className="bg-gradient-to-r from-brand-600 to-sky-500 bg-clip-text text-transparent">Trusted Globally.</span></>}
           subtitle="A complete portfolio spanning cloud, security, connectivity, and intelligence — all under one SLA."
           className="mx-auto"
         />
@@ -91,7 +91,7 @@ export default function Solutions() {
                 <p className="text-sm leading-relaxed text-ink-500">{sub}</p>
                 {num && (
                   <div className="mt-5 flex items-end gap-2">
-                    <div className="bg-gradient-to-br from-brand-600 to-accent-500 bg-clip-text font-display text-2xl font-bold leading-none text-transparent">{num}</div>
+                    <div className="bg-gradient-to-br from-brand-600 to-sky-500 bg-clip-text font-display text-2xl font-bold leading-none text-transparent">{num}</div>
                     <div className="pb-1 font-mono text-[11px] text-ink-400">{numLabel}</div>
                   </div>
                 )}

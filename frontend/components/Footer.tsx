@@ -58,7 +58,7 @@ function FooterLink({ href, children }: { href: string; children: React.ReactNod
   const isExternal = href.startsWith('mailto:') || href.startsWith('tel:')
   const className = 'group/link relative inline-flex w-fit items-center text-[13px] text-white/55 transition-colors duration-200 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-500 focus-visible:rounded-control'
   const underline = (
-    <span aria-hidden="true" className="absolute -bottom-0.5 left-0 h-px w-full origin-left scale-x-0 bg-gradient-to-r from-brand-400 to-accent-400 transition-transform duration-300 ease-out group-hover/link:scale-x-100" />
+    <span aria-hidden="true" className="absolute -bottom-0.5 left-0 h-px w-full origin-left scale-x-0 bg-gradient-to-r from-brand-400 to-sky-400 transition-transform duration-300 ease-out group-hover/link:scale-x-100" />
   )
   if (isExternal) {
     return <a href={href} className={className}>{children}{underline}</a>
@@ -136,7 +136,7 @@ export default function Footer() {
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 opacity-60 [animation:heroGradientDrift_24s_ease-in-out_infinite] bg-[length:160%_160%]"
-        style={{ background: 'radial-gradient(ellipse 60% 50% at 10% 0%,rgba(91,53,213,.18) 0%,transparent 55%), radial-gradient(ellipse 50% 40% at 95% 100%,rgba(232,64,26,.08) 0%,transparent 50%)' }}
+        style={{ background: 'radial-gradient(ellipse 60% 50% at 10% 0%,rgba(91,53,213,.18) 0%,transparent 55%), radial-gradient(ellipse 50% 40% at 95% 100%,rgba(14,165,233,.08) 0%,transparent 50%)' }}
       />
 
       <Container className="relative z-[1] max-w-[1400px]">

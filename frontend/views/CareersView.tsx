@@ -44,7 +44,7 @@ export default function CareersPage() {
             </span>
             <h1 className="mb-5 font-display text-[clamp(2.2rem,6vw,4.5rem)] font-bold leading-[1.08] tracking-tight text-ink-950">
               Build the future of<br />
-              <span className="bg-gradient-to-r from-brand-600 to-accent-500 bg-clip-text text-transparent">African technology</span>
+              <span className="bg-gradient-to-r from-brand-600 to-sky-500 bg-clip-text text-transparent">African technology</span>
             </h1>
             <p className="mb-8 max-w-xl text-[clamp(15px,2vw,18px)] leading-relaxed text-ink-500">
               FlowTech Africa is a proudly South African ICT company with over 20 years of experience. Join a team that powers enterprise digital transformation across the continent.

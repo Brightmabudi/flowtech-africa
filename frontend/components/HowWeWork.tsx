@@ -20,7 +20,7 @@ export default function HowWeWork() {
             </span>
             <h2 className="mb-4 font-display text-[clamp(2rem,3.5vw,3rem)] font-bold leading-[1.05] tracking-tight text-ink-950">
               Understanding You{' '}
-              <span className="bg-gradient-to-r from-brand-600 to-accent-500 bg-clip-text text-transparent">Before We Build</span>
+              <span className="bg-gradient-to-r from-brand-600 to-sky-500 bg-clip-text text-transparent">Before We Build</span>
             </h2>
             <p className="text-base leading-relaxed text-ink-500">
               FlowTech Africa is a solutions driven company. We believe in understanding our client requirements first, and only then do we propose a suitable solution. We have structured our company to provide both product-solutions and services-solutions.

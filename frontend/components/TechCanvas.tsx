@@ -25,7 +25,7 @@ interface Pulse {
   i: number; j: number; t: number; speed: number; color: string
 }
 
-const NODE_COLORS = ['#5B35D5', '#6D4AE8', '#E8401A', '#0EA5E9', '#7C5CFC', '#B754D9', '#F5C842']
+const NODE_COLORS = ['#5B35D5', '#6D4AE8', '#E8401A', '#0EA5E9', '#7C5CFC', '#3B82F6', '#F5C842']
 const MAX_DIST    = 170
 const NODE_COUNT  = 60
 

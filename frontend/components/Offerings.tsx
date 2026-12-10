@@ -20,7 +20,7 @@ export default function Offerings() {
       <Container>
         <SectionHeader
           eyebrow="Our Offerings"
-          title={<>From AI to Zero-Trust.{' '}<span className="bg-gradient-to-r from-brand-600 to-accent-500 bg-clip-text text-transparent">Licence-Free.</span></>}
+          title={<>From AI to Zero-Trust.{' '}<span className="bg-gradient-to-r from-brand-600 to-sky-500 bg-clip-text text-transparent">Licence-Free.</span></>}
           subtitle="The world's best technology solutions, tailored, licence-free, and supported right here in South Africa."
         />
 

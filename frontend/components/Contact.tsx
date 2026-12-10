@@ -55,7 +55,7 @@ export default function Contact() {
       <Container>
         <SectionHeader
           eyebrow="Get In Touch"
-          title={<>Let&apos;s{' '}<span className="bg-gradient-to-r from-brand-600 to-accent-500 bg-clip-text text-transparent">Connect</span></>}
+          title={<>Let&apos;s{' '}<span className="bg-gradient-to-r from-brand-600 to-sky-500 bg-clip-text text-transparent">Connect</span></>}
         />
 
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-[1fr_1.2fr] lg:gap-14">
@@ -67,7 +67,7 @@ export default function Contact() {
             <div className="flex flex-col gap-3.5">
               {INFO.map(({ icon, title, body }) => (
                 <div key={title} className="flex items-start gap-3.5 rounded-card border border-brand-600/10 bg-white p-[18px] shadow-brand-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-brand-600/30">
-                  <div className="flex h-[38px] w-[38px] flex-shrink-0 items-center justify-center rounded-control border border-brand-600/15 bg-gradient-to-br from-brand-800/10 to-accent-500/10 text-brand-600" aria-hidden="true">
+                  <div className="flex h-[38px] w-[38px] flex-shrink-0 items-center justify-center rounded-control border border-brand-600/15 bg-gradient-to-br from-brand-800/10 to-sky-500/10 text-brand-600" aria-hidden="true">
                     {icon}
                   </div>
                   <div>

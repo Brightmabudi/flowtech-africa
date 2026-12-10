@@ -25,7 +25,7 @@ export default function SectionHeader({ eyebrow, title, subtitle, align = 'left'
         'mb-4 inline-flex items-center gap-2.5 font-mono text-[11px] font-bold uppercase tracking-[0.18em]',
         dark ? 'text-accent-400' : 'text-accent-600',
       )}>
-        <span aria-hidden="true" className="h-0.5 w-7 rounded-full bg-gradient-to-r from-accent-500 to-brand-600" />
+        <span aria-hidden="true" className="h-0.5 w-7 rounded-full bg-gradient-to-r from-sky-500 to-brand-600" />
         {eyebrow}
       </span>
       <h2 className={cn(

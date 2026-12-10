@@ -89,7 +89,7 @@ export const OFFERINGS: OfferingCategory[] = [
     ],
   },
   {
-    title: 'Professional Services', icon: 'Briefcase', color: '#EC4899',
+    title: 'Professional Services', icon: 'Briefcase', color: '#14B8A6',
     items: [
       { name: 'Discovery Workshops', desc: 'Half-day sessions to map your exact needs and priorities.' },
       { name: 'Solution Architecture & Design', desc: 'Detailed technical blueprints tailored to your environment.' },

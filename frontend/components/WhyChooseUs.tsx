@@ -16,7 +16,7 @@ const REASONS = [
   { icon: <ShieldCheck size={22} />, color: '#EF4444', title: 'Cybersecurity Services',                    desc: 'Zero-trust security architecture protecting your business from evolving digital threats, by design.' },
   { icon: <LayoutGrid size={22} />,  color: '#F59E0B', title: 'Digital Business Platforms',                desc: 'License-free, fully owned digital platforms designed to grow with your business, not against it.' },
   { icon: <Network size={22} />,     color: '#06B6D4', title: 'Enterprise Systems Integration',             desc: 'Seamlessly connect your existing systems into one unified, efficient technology ecosystem.' },
-  { icon: <Headphones size={22} />,  color: '#EC4899', title: 'Dedicated Technical Support',                desc: 'Real engineers on call around the clock, ready to keep your systems running smoothly.' },
+  { icon: <Headphones size={22} />,  color: '#14B8A6', title: 'Dedicated Technical Support',                desc: 'Real engineers on call around the clock, ready to keep your systems running smoothly.' },
   { icon: <TrendingUp size={22} />,  color: '#22C55E', title: 'Scalable Solutions for Growing Businesses',  desc: 'Flexible technology architecture that scales effortlessly as your business expands into new markets.' },
 ]
 
@@ -27,7 +27,7 @@ export default function WhyChooseUs() {
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 [animation:heroGradientDrift_20s_ease-in-out_infinite] bg-[length:160%_160%]"
-        style={{ background: 'radial-gradient(ellipse 80% 60% at 15% 10%,rgba(91,53,213,.35) 0%,transparent 55%), radial-gradient(ellipse 60% 50% at 85% 30%,rgba(232,64,26,.14) 0%,transparent 50%), radial-gradient(ellipse 55% 45% at 30% 90%,rgba(14,165,233,.12) 0%,transparent 50%)' }}
+        style={{ background: 'radial-gradient(ellipse 80% 60% at 15% 10%,rgba(91,53,213,.35) 0%,transparent 55%), radial-gradient(ellipse 60% 50% at 85% 30%,rgba(14,165,233,.14) 0%,transparent 50%), radial-gradient(ellipse 55% 45% at 30% 90%,rgba(14,165,233,.12) 0%,transparent 50%)' }}
       />
       {/* Faint grid overlay, consistent with the site's other dark panels */}
       <div
@@ -41,7 +41,7 @@ export default function WhyChooseUs() {
           align="center"
           dark
           eyebrow="Why FlowTech Africa"
-          title={<>Why Choose{' '}<span className="bg-gradient-to-r from-brand-400 to-accent-400 bg-clip-text text-transparent">FlowTech Africa</span></>}
+          title={<>Why Choose{' '}<span className="bg-gradient-to-r from-brand-400 to-sky-400 bg-clip-text text-transparent">FlowTech Africa</span></>}
           subtitle="Everything you need from a technology partner, in one place — proven experience, modern capability, and support that never sleeps."
           className="mx-auto"
         />
@@ -86,7 +86,7 @@ export default function WhyChooseUs() {
         >
           <h3 className="font-display text-[clamp(1.6rem,3vw,2.4rem)] font-bold leading-tight tracking-tight text-white">
             Let&apos;s Build Your{' '}
-            <span className="bg-gradient-to-r from-brand-400 to-accent-400 bg-clip-text text-transparent">Digital Future</span>
+            <span className="bg-gradient-to-r from-brand-400 to-sky-400 bg-clip-text text-transparent">Digital Future</span>
           </h3>
           <Button href="#contact" size="lg" icon={<ArrowRight size={16} />} iconPosition="right">
             Talk to Our Experts

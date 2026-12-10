@@ -27,7 +27,7 @@ export default function About() {
           sizes="100vw"
           className="object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-br from-[#2D1580]/85 via-brand-600/70 to-accent-500/30" />
+        <div className="absolute inset-0 bg-gradient-to-br from-[#2D1580]/85 via-brand-600/70 to-sky-500/30" />
         <div className="absolute inset-0 flex flex-col items-center justify-center px-6 text-center sm:px-16">
           <motion.div initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
             <span className="mb-4 inline-flex items-center gap-2 font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-accent-400">About FlowTech Africa</span>

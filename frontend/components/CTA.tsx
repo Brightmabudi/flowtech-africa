@@ -18,7 +18,7 @@ export default function CTA() {
           <span className="mb-5 flex items-center justify-center gap-2 font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-accent-400">Start Today</span>
           <h2 className="mb-5 font-display text-[clamp(2rem,4vw,3.2rem)] font-bold leading-[1.1] tracking-tight text-white">
             Ready to transform<br />
-            <span className="bg-gradient-to-r from-brand-400 to-accent-400 bg-clip-text text-transparent">your business?</span>
+            <span className="bg-gradient-to-r from-brand-400 to-sky-400 bg-clip-text text-transparent">your business?</span>
           </h2>
           <p className="mx-auto mb-10 max-w-xl text-base leading-relaxed text-white/70">
             Join 500+ organisations across Africa who trust FlowTech for their mission-critical ICT infrastructure. Our team is ready for a no-obligation consultation.

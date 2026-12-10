@@ -27,7 +27,7 @@ export default function Card({ children, variant = 'default', hoverLift = true, 
       className,
     )}>
       {topAccent && (
-        <span aria-hidden="true" className="absolute bottom-0 left-0 right-0 h-0.5 origin-left scale-x-0 bg-gradient-to-r from-brand-600 to-accent-500 transition-transform duration-300 group-hover:scale-x-100" />
+        <span aria-hidden="true" className="absolute bottom-0 left-0 right-0 h-0.5 origin-left scale-x-0 bg-gradient-to-r from-brand-600 to-sky-500 transition-transform duration-300 group-hover:scale-x-100" />
       )}
       {children}
     </Tag>

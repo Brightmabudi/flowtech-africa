@@ -42,7 +42,7 @@ export default function ServiceCardGrid({ items, staggerMs = 120, showProgress =
             <motion.div
               animate={{ width: `${(visibleCount / items.length) * 100}%` }}
               transition={{ duration: 0.4 }}
-              className="h-full rounded-full bg-gradient-to-r from-brand-600 to-accent-500"
+              className="h-full rounded-full bg-gradient-to-r from-brand-600 to-sky-500"
             />
           </div>
           <span className="whitespace-nowrap font-mono text-[11px] text-ink-400">{visibleCount} / {items.length}</span>

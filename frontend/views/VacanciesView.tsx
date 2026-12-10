@@ -24,7 +24,7 @@ const DEPT_COLORS: Record<string, { bg: string; text: string; border: string }> 
   Operations:       { bg: 'rgba(59,130,246,0.08)',  text: '#1D4ED8', border: 'rgba(59,130,246,0.2)' },
   Finance:          { bg: 'rgba(245,158,11,0.08)',  text: '#B45309', border: 'rgba(245,158,11,0.2)' },
   'Human Resources':{ bg: 'rgba(139,92,246,0.08)', text: '#6D28D9', border: 'rgba(139,92,246,0.2)' },
-  Marketing:        { bg: 'rgba(236,72,153,0.08)',  text: '#BE185D', border: 'rgba(236,72,153,0.2)' },
+  Marketing:        { bg: 'rgba(20,184,166,0.08)',  text: '#0F766E', border: 'rgba(20,184,166,0.2)' },
 }
 
 function DeptBadge({ dept }: { dept: string }) {

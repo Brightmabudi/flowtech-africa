@@ -263,7 +263,7 @@ export const SERVICES: ServiceDefinition[] = [
     title: 'Microsoft Solutions',
     tagline: 'Licensing, deployment, and management across the Microsoft ecosystem.',
     icon: 'Boxes',
-    color: '#EC4899',
+    color: '#14B8A6',
     overview: {
       heading: 'Microsoft 365, Azure, and Dynamics — deployed and managed properly',
       paragraphs: [

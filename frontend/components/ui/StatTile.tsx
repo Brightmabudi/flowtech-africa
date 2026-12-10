@@ -54,7 +54,7 @@ export default function StatTile({ value, suffix = '', label, sub, icon, dark = 
           {icon}
         </div>
       )}
-      <div className="bg-gradient-to-br from-brand-600 to-accent-500 bg-clip-text font-display text-[2.4rem] font-bold leading-none text-transparent">
+      <div className="bg-gradient-to-br from-brand-600 to-sky-500 bg-clip-text font-display text-[2.4rem] font-bold leading-none text-transparent">
         {count}{suffix}
       </div>
       <div>

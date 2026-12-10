@@ -20,7 +20,7 @@ export default function Services() {
       <Container>
         <SectionHeader
           eyebrow="What We Do"
-          title={<>Enterprise Services.{' '}<span className="bg-gradient-to-r from-brand-600 to-accent-500 bg-clip-text text-transparent">African Scale.</span></>}
+          title={<>Enterprise Services.{' '}<span className="bg-gradient-to-r from-brand-600 to-sky-500 bg-clip-text text-transparent">African Scale.</span></>}
           subtitle="Six core pillars covering every dimension of modern ICT — delivered with local expertise and global standards."
         />
 

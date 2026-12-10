@@ -35,7 +35,7 @@ export default function Purpose() {
               </span>
               <h2 className="mb-5 font-display text-[clamp(1.8rem,3vw,2.6rem)] font-bold leading-tight tracking-tight text-white">
                 Let Us Be Your{' '}
-                <span className="bg-gradient-to-r from-brand-400 to-accent-400 bg-clip-text text-transparent">Software Solution Partners</span>
+                <span className="bg-gradient-to-r from-brand-400 to-sky-400 bg-clip-text text-transparent">Software Solution Partners</span>
               </h2>
               <p className="mb-7 text-[15px] leading-relaxed text-white/70">
                 At FlowTech Africa, our purpose is to glorify God in everything we do. We believe nothing is possible without God&apos;s blessing. That is why we create an environment where our staff can use their God-given gifts and talents to provide innovative solutions that meet your needs.
@@ -55,7 +55,7 @@ export default function Purpose() {
         <SectionHeader
           align="center"
           eyebrow="Our Foundation"
-          title={<>Purpose, Mission, Passion{' '}<span className="bg-gradient-to-r from-brand-600 to-accent-500 bg-clip-text text-transparent">&amp; Experience</span></>}
+          title={<>Purpose, Mission, Passion{' '}<span className="bg-gradient-to-r from-brand-600 to-sky-500 bg-clip-text text-transparent">&amp; Experience</span></>}
           subtitle="The values and beliefs that drive everything we do at FlowTech Africa."
           className="mx-auto"
         />

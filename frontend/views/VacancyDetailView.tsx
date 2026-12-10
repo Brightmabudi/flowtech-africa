@@ -14,7 +14,7 @@ import type { Vacancy, VacancyPayload } from '@backend/services/vacancy-types'
 
 const DEPT_COLORS: Record<string, string> = {
   Engineering: '#5B35D5', Security: '#E8401A', Sales: '#10B981', Operations: '#0EA5E9',
-  Finance: '#F59E0B', 'Human Resources': '#8B5CF6', Marketing: '#EC4899',
+  Finance: '#F59E0B', 'Human Resources': '#8B5CF6', Marketing: '#14B8A6',
 }
 
 function fmtDate(iso: string) {
