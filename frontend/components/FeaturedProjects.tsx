@@ -15,8 +15,8 @@ const PROJECTS = [
   },
   {
     icon: <Shield size={22} />, color: '#E8401A', category: 'Cybersecurity',
-    title: '24/7 Managed Security Operations',
-    desc: 'Continuous SOC monitoring, threat detection, and incident response deployed to bring mean-time-to-respond down across a distributed enterprise estate.',
+    title: 'Managed Security Operations',
+    desc: 'SOC monitoring, threat detection, and incident response deployed to bring mean-time-to-respond down across a distributed enterprise estate.',
     scope: ['SOC deployment', 'Threat monitoring', 'Incident response'],
   },
   {

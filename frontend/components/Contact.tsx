@@ -10,7 +10,7 @@ const INFO = [
   { icon: <MapPin size={15} />, title: 'HEAD OFFICE', body: 'Block H, 92 Haymeadow Cres\nFaerie Glen, Pretoria, 0081' },
   { icon: <Phone size={15} />,  title: 'PHONE',        body: '012 881 1930 | 086 568 8474' },
   { icon: <Mail size={15} />,   title: 'EMAIL',        body: 'michellef@flowtech.africa' },
-  { icon: <Clock size={15} />,  title: 'SUPPORT',      body: '24/7 NOC & Helpdesk\nRound-the-clock human support' },
+  { icon: <Clock size={15} />,  title: 'SUPPORT',      body: 'Mon–Fri, 08:00–17:00 SAST\nExtended cover available by SLA' },
 ]
 
 const inputClass = 'w-full rounded-control border border-brand-600/15 bg-ink-50 px-4 py-3 font-sans text-sm text-ink-950 outline-none transition-shadow focus:border-brand-600 focus:shadow-[0_0_0_3px_rgba(91,53,213,.15)]'

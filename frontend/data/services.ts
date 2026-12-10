@@ -153,14 +153,14 @@ export const SERVICES: ServiceDefinition[] = [
     overview: {
       heading: 'Security architected in from day one — not bolted on after an incident',
       paragraphs: [
-        'Every solution we deliver is architected with zero-trust principles from the start. That means SOC-as-a-Service monitoring, threat intelligence, and 24/7 incident response, backed by certified analysts who understand African threat landscapes specifically.',
+        'Every solution we deliver is architected with zero-trust principles from the start. That means SOC-as-a-Service monitoring, threat intelligence, and managed incident response, backed by security specialists who understand the South African threat landscape.',
         'Security isn’t a checkbox exercise — it’s baked into every layer of the stack we build or manage, from network edge to application code.',
       ],
     },
     benefits: [
       { title: 'Zero-trust by default', desc: 'No implicit trust based on network location — every access request is verified.' },
-      { title: '24/7 SOC monitoring', desc: 'Continuous threat monitoring and incident response, not business-hours-only coverage.' },
-      { title: 'Rapid response times', desc: 'Certified analysts on call around the clock to contain and remediate incidents fast.' },
+      { title: 'Managed SOC monitoring', desc: 'Ongoing threat monitoring and incident response, with coverage hours agreed in your SLA.' },
+      { title: 'Rapid response times', desc: 'Security specialists ready to contain and remediate incidents fast.' },
       { title: 'Compliance-ready', desc: 'Security posture aligned to ISO 27001 and relevant regulatory frameworks from the outset.' },
     ],
     technologies: ['SOC-as-a-Service', 'SIEM', 'Zero Trust Architecture', 'Penetration Testing', 'Threat Intelligence', 'Endpoint Detection & Response', 'ISO 27001'],
@@ -168,16 +168,16 @@ export const SERVICES: ServiceDefinition[] = [
       { step: '01', title: 'Security Assessment', desc: 'Full audit of your current security posture, gaps, and exposure across the estate.' },
       { step: '02', title: 'Architecture & Hardening', desc: 'Zero-trust architecture design and remediation of identified vulnerabilities.' },
       { step: '03', title: 'SOC Deployment', desc: 'Continuous monitoring deployed across endpoints, network, and cloud environments.' },
-      { step: '04', title: '24/7 Response', desc: 'Ongoing monitoring with certified analysts ready to contain and respond to incidents.' },
+      { step: '04', title: 'Monitor & Respond', desc: 'Ongoing monitoring with security specialists ready to contain and respond to incidents.' },
     ],
     caseStudies: [
-      { title: '24/7 Managed Security Operations', category: 'SOC Deployment', desc: 'Continuous SOC monitoring and incident response deployed to bring mean-time-to-respond down across a distributed enterprise estate.', scope: ['SOC deployment', 'Threat monitoring', 'Incident response'] },
+      { title: 'Managed Security Operations', category: 'SOC Deployment', desc: 'SOC monitoring and incident response deployed to bring mean-time-to-respond down across a distributed enterprise estate.', scope: ['SOC deployment', 'Threat monitoring', 'Incident response'] },
       { title: 'Post-Incident Zero-Trust Rebuild', category: 'Security Architecture', desc: 'A full zero-trust architecture rebuild following a security incident, closing the access-control gaps that enabled it.', scope: ['Incident review', 'Architecture redesign', 'Staff security training'] },
     ],
     faq: [
       { q: 'What does "zero trust" actually mean in practice?', a: 'No user or device is trusted by default, even inside the network perimeter — every access request is verified against policy.' },
       { q: 'Do you offer SOC monitoring as a standalone service?', a: 'Yes — SOC-as-a-Service can be deployed independently of other engagements, covering endpoints, network, and cloud.' },
-      { q: 'How fast is your incident response time?', a: 'Our certified analysts operate 24/7 specifically to minimise the gap between detection and containment.' },
+      { q: 'How fast is your incident response time?', a: 'Response times are agreed upfront in your SLA, and our security specialists work to minimise the gap between detection and containment.' },
       { q: 'Can you help us achieve ISO 27001 compliance?', a: 'Yes — compliance alignment is built into our security architecture work, not treated as a separate exercise.' },
     ],
   },
@@ -192,12 +192,12 @@ export const SERVICES: ServiceDefinition[] = [
       heading: 'Your IT operations, fully managed',
       paragraphs: [
         'From monitoring and patching to helpdesk and lifecycle management, we run the full operational stack so your internal team isn’t buried in day-to-day ticket resolution.',
-        'Our NOC and helpdesk teams operate around the clock, with proactive monitoring designed to catch issues before they become outages — not just react once something has already broken.',
+        'Our NOC and helpdesk teams use proactive monitoring designed to catch issues before they become outages — not just react once something has already broken.',
       ],
     },
     benefits: [
       { title: 'Proactive, not reactive', desc: 'Monitoring designed to catch problems before they become downtime.' },
-      { title: '24/7 NOC & helpdesk', desc: 'Real engineers on call around the clock, ready to respond when you need them.' },
+      { title: 'NOC & helpdesk', desc: 'Real engineers who know your environment, with support hours agreed in your SLA.' },
       { title: 'Predictable costs', desc: 'Fixed-scope managed services replace unpredictable break-fix billing.' },
       { title: 'Frees your internal team', desc: 'Your staff focus on strategic work, not routine IT operations and firefighting.' },
     ],
@@ -214,7 +214,7 @@ export const SERVICES: ServiceDefinition[] = [
     ],
     faq: [
       { q: 'Do you replace our internal IT team or work alongside them?', a: 'Most engagements augment an existing internal team, taking routine operations off their plate so they can focus on strategic work.' },
-      { q: 'What are your support response times?', a: 'Our NOC and helpdesk teams operate 24/7, and response times are agreed upfront in your SLA.' },
+      { q: 'What are your support response times?', a: 'Our helpdesk is available Monday to Friday, 08:00–17:00 SAST. Response times and any extended cover are agreed upfront in your SLA.' },
       { q: 'Is managed IT billed per-incident or a fixed fee?', a: 'Fixed-scope managed services, giving you predictable monthly costs instead of unpredictable break-fix billing.' },
       { q: 'Can you take over an environment you didn’t originally set up?', a: 'Yes — environment audits at the start of engagement are specifically designed to onboard existing, unfamiliar infrastructure.' },
     ],

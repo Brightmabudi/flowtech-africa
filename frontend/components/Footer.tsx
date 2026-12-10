@@ -213,7 +213,7 @@ export default function Footer() {
               </div>
               <div className="flex items-start gap-2.5 text-[13px] leading-relaxed text-white/55">
                 <Clock size={14} className="mt-0.5 flex-shrink-0 text-accent-400" aria-hidden="true" />
-                <span>Mon&ndash;Fri: 08:00&ndash;17:00 SAST<br />24/7 NOC &amp; Helpdesk Support</span>
+                <span>Mon&ndash;Fri: 08:00&ndash;17:00 SAST<br />Extended support available by SLA</span>
               </div>
             </div>
             <Link

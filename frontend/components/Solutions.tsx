@@ -16,7 +16,7 @@ const CARDS = [
     span: '', tag: 'SECURITY',
     icon: <Lock size={26} />, color: '#E8401A',
     title: 'Security Operations',
-    sub: '24/7 SOC monitoring, threat hunting, and incident response managed by certified analysts.',
+    sub: 'SOC monitoring, threat hunting, and incident response managed by experienced security specialists.',
   },
   {
     span: '', tag: 'MANAGED',

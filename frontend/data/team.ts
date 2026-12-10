@@ -17,7 +17,7 @@ export const TEAM_CATEGORIES: { category: TeamCategory; desc: string }[] = [
   { category: 'Project Managers',  desc: 'Delivery, coordination, and client engagement.' },
   { category: 'Developers',        desc: 'Software, cloud, and platform engineering.' },
   { category: 'Designers',         desc: 'Product, UX, and visual design.' },
-  { category: 'Support Team',      desc: '24/7 NOC, helpdesk, and client support.' },
+  { category: 'Support Team',      desc: 'NOC, helpdesk, and client support.' },
 ]
 
 export const TEAM: TeamMember[] = [

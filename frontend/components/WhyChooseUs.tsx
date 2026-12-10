@@ -16,7 +16,7 @@ const REASONS = [
   { icon: <ShieldCheck size={22} />, color: '#EF4444', title: 'Cybersecurity Services',                    desc: 'Zero-trust security architecture protecting your business from evolving digital threats, by design.' },
   { icon: <LayoutGrid size={22} />,  color: '#F59E0B', title: 'Digital Business Platforms',                desc: 'License-free, fully owned digital platforms designed to grow with your business, not against it.' },
   { icon: <Network size={22} />,     color: '#06B6D4', title: 'Enterprise Systems Integration',             desc: 'Seamlessly connect your existing systems into one unified, efficient technology ecosystem.' },
-  { icon: <Headphones size={22} />,  color: '#14B8A6', title: 'Dedicated Technical Support',                desc: 'Real engineers on call around the clock, ready to keep your systems running smoothly.' },
+  { icon: <Headphones size={22} />,  color: '#14B8A6', title: 'Dedicated Technical Support',                desc: 'Real engineers who know your environment, ready to keep your systems running smoothly.' },
   { icon: <TrendingUp size={22} />,  color: '#22C55E', title: 'Scalable Solutions for Growing Businesses',  desc: 'Flexible technology architecture that scales effortlessly as your business expands into new markets.' },
 ]
 
