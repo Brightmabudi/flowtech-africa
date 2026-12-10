@@ -14,7 +14,7 @@ const variants = {
   default: 'bg-ink-50 border border-brand-600/10',
   elevated: 'bg-white border border-brand-600/10 shadow-brand-sm',
   dark: 'bg-white/[0.03] border border-white/10',
-  glass: 'bg-white/60 backdrop-blur-xl border border-white/40 shadow-brand-sm',
+  glass: 'bg-white/85 border border-white/40 shadow-brand-sm',
 }
 
 export default function Card({ children, variant = 'default', hoverLift = true, topAccent = false, className, as = 'div' }: CardProps) {

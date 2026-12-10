@@ -40,9 +40,8 @@ export default function Offerings() {
                   onClick={() => setActive(i)}
                   className={cn(
                     'flex flex-shrink-0 items-center gap-3 rounded-control border px-4 py-3 text-left text-sm font-semibold transition-all',
-                    selected ? 'border-transparent text-white shadow-brand-lg' : 'border-brand-600/15 bg-white text-ink-700 hover:border-brand-600/40',
+                    selected ? 'border-transparent bg-brand-700 text-white shadow-brand-lg' : 'border-brand-600/15 bg-white text-ink-700 hover:border-brand-600/40',
                   )}
-                  style={selected ? { background: o.color } : undefined}
                 >
                   <TabIcon size={18} aria-hidden="true" className="flex-shrink-0" style={selected ? undefined : { color: o.color }} />
                   <span>{o.title}</span>

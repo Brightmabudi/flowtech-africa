@@ -45,7 +45,7 @@ export default function StatTile({ value, suffix = '', label, sub, icon, dark = 
       ref={ref}
       className={cn(
         'flex flex-col items-start gap-3 rounded-card border p-6 transition-transform duration-300 hover:-translate-y-1',
-        dark ? 'border-white/10 bg-white/[0.06] backdrop-blur-xl' : 'border-brand-600/10 bg-white shadow-brand-sm',
+        dark ? 'border-white/10 bg-white/[0.06]' : 'border-brand-600/10 bg-white shadow-brand-sm',
         className,
       )}
     >

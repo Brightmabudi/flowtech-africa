@@ -26,8 +26,8 @@ export default function Purpose() {
         <motion.div initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.2 }} transition={{ duration: 0.7 }} className="mb-16 lg:mb-20">
           <div className="relative overflow-hidden rounded-panel bg-gradient-to-br from-[#2D1580] to-brand-600">
             <div aria-hidden="true" className="absolute inset-0" style={{ backgroundImage: 'linear-gradient(rgba(91,53,213,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(91,53,213,.07) 1px,transparent 1px)', backgroundSize: '40px 40px' }} />
-            <div aria-hidden="true" className="pointer-events-none absolute left-[20%] top-[10%] h-[240px] w-[240px] rounded-full bg-brand-600/15 blur-[80px]" />
-            <div aria-hidden="true" className="pointer-events-none absolute bottom-[10%] right-[20%] h-[180px] w-[180px] rounded-full bg-accent-500/10 blur-[60px]" />
+            <div aria-hidden="true" className="pointer-events-none absolute left-[15%] top-[2%] h-[400px] w-[400px]" style={{ background: 'radial-gradient(closest-side, rgba(91,53,213,0.15), rgba(91,53,213,0))' }} />
+            <div aria-hidden="true" className="pointer-events-none absolute bottom-[2%] right-[15%] h-[300px] w-[300px]" style={{ background: 'radial-gradient(closest-side, rgba(14,165,233,0.12), rgba(14,165,233,0))' }} />
 
             <div className="relative z-[1] mx-auto max-w-[640px] p-8 text-center sm:p-14">
               <span className="mb-4 inline-flex items-center gap-2 font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-accent-400">

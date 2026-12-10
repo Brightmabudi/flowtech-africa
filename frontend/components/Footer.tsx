@@ -135,7 +135,7 @@ export default function Footer() {
       {/* Subtle animated gradient background */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 opacity-60 [animation:heroGradientDrift_24s_ease-in-out_infinite] bg-[length:160%_160%]"
+        className="pointer-events-none absolute inset-0 opacity-60"
         style={{ background: 'radial-gradient(ellipse 60% 50% at 10% 0%,rgba(91,53,213,.18) 0%,transparent 55%), radial-gradient(ellipse 50% 40% at 95% 100%,rgba(14,165,233,.08) 0%,transparent 50%)' }}
       />
 

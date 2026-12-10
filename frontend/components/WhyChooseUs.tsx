@@ -26,7 +26,7 @@ export default function WhyChooseUs() {
       {/* Subtle animated gradient background */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 [animation:heroGradientDrift_20s_ease-in-out_infinite] bg-[length:160%_160%]"
+        className="pointer-events-none absolute inset-0"
         style={{ background: 'radial-gradient(ellipse 80% 60% at 15% 10%,rgba(91,53,213,.35) 0%,transparent 55%), radial-gradient(ellipse 60% 50% at 85% 30%,rgba(14,165,233,.14) 0%,transparent 50%), radial-gradient(ellipse 55% 45% at 30% 90%,rgba(14,165,233,.12) 0%,transparent 50%)' }}
       />
       {/* Faint grid overlay, consistent with the site's other dark panels */}
@@ -54,7 +54,7 @@ export default function WhyChooseUs() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.3 }}
               transition={{ duration: 0.5, delay: (i % 5) * 0.08 }}
-              className="group relative overflow-hidden rounded-card border border-white/10 bg-white/[0.05] p-6 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1.5 hover:border-white/25 hover:bg-white/[0.08]"
+              className="group relative overflow-hidden rounded-card border border-white/10 bg-white/[0.05] p-6 transition-all duration-300 hover:-translate-y-1.5 hover:border-white/25 hover:bg-white/[0.08]"
               style={{ boxShadow: '0 0 0 rgba(0,0,0,0)' }}
             >
               {/* Soft glow on hover */}

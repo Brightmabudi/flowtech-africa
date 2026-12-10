@@ -28,10 +28,10 @@ const STATS = [
 export default function Hero() {
   return (
     <section id="home" className="relative overflow-hidden bg-white px-6 pb-16 pt-28 sm:px-10 sm:pt-32 lg:px-24">
-      <div aria-hidden="true" className="pointer-events-none absolute -right-40 -top-40 h-[620px] w-[620px] rounded-full bg-brand-100/70 blur-3xl" />
+      <div aria-hidden="true" className="pointer-events-none absolute -right-56 -top-56 h-[820px] w-[820px]" style={{ background: 'radial-gradient(closest-side, rgba(235,227,253,0.75), rgba(235,227,253,0))' }} />
 
       <div className="relative mx-auto grid max-w-7xl items-center gap-12 lg:grid-cols-[1fr_1.1fr] lg:gap-6">
-        <div className="animate-[fadeUp_.8s_both]">
+        <div>
           <span className="mb-5 inline-block font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-brand-600">
             Your Business Solutions Partner
           </span>

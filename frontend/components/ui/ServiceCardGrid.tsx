@@ -78,7 +78,7 @@ export default function ServiceCardGrid({ items, staggerMs = 120, showProgress =
                 href={item.learnMoreHref}
                 className="mt-4 inline-flex items-center gap-1.5 rounded-control text-xs font-bold text-brand-600 transition-colors hover:text-accent-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-600"
               >
-                Learn more <ArrowRight size={12} aria-hidden="true" />
+                Learn more<span className="sr-only"> about {item.title}</span> <ArrowRight size={12} aria-hidden="true" />
               </a>
             )}
           </Card>

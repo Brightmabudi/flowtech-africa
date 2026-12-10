@@ -39,8 +39,8 @@ export default function ServicePageTemplate({ service }: { service: ServiceDefin
       <section className="relative overflow-hidden bg-white px-6 pb-16 pt-28 sm:px-10 sm:pt-32 lg:px-24">
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute -right-40 -top-40 h-[560px] w-[560px] rounded-full blur-3xl"
-          style={{ background: `${service.color}22` }}
+          className="pointer-events-none absolute -right-56 -top-56 h-[760px] w-[760px]"
+          style={{ background: `radial-gradient(closest-side, ${service.color}22, ${service.color}00)` }}
         />
         <Container className="relative z-[1] grid items-center gap-10 lg:grid-cols-[1fr_1fr]">
           <motion.div initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
