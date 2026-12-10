@@ -50,7 +50,7 @@ const CAREERS_LINKS = [
   { label: 'Life at FlowTech',    href: '/careers' },                          // TODO: no dedicated page yet
 ]
 
-const CREDENTIALS = ['Level 1 B-BBEE', 'ISO 27001', 'ISO 9001', 'COBIT 5', 'ITIL v4']
+const CREDENTIALS = ['Level 1 B-BBEE', 'Proudly South African', '20+ Years in ICT']
 
 // ── Animated-underline link ──────────────────────────────────────────────────
 

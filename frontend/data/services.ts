@@ -197,7 +197,7 @@ export const SERVICES: ServiceDefinition[] = [
     },
     benefits: [
       { title: 'Proactive, not reactive', desc: 'Monitoring designed to catch problems before they become downtime.' },
-      { title: '24/7 NOC & helpdesk', desc: 'Real engineers on call around the clock, with average first response under 15 minutes.' },
+      { title: '24/7 NOC & helpdesk', desc: 'Real engineers on call around the clock, ready to respond when you need them.' },
       { title: 'Predictable costs', desc: 'Fixed-scope managed services replace unpredictable break-fix billing.' },
       { title: 'Frees your internal team', desc: 'Your staff focus on strategic work, not routine IT operations and firefighting.' },
     ],
@@ -214,7 +214,7 @@ export const SERVICES: ServiceDefinition[] = [
     ],
     faq: [
       { q: 'Do you replace our internal IT team or work alongside them?', a: 'Most engagements augment an existing internal team, taking routine operations off their plate so they can focus on strategic work.' },
-      { q: 'What are your support response times?', a: 'Our NOC and helpdesk teams average under 15 minutes for first response, operating 24/7.' },
+      { q: 'What are your support response times?', a: 'Our NOC and helpdesk teams operate 24/7, and response times are agreed upfront in your SLA.' },
       { q: 'Is managed IT billed per-incident or a fixed fee?', a: 'Fixed-scope managed services, giving you predictable monthly costs instead of unpredictable break-fix billing.' },
       { q: 'Can you take over an environment you didn’t originally set up?', a: 'Yes — environment audits at the start of engagement are specifically designed to onboard existing, unfamiliar infrastructure.' },
     ],
@@ -223,13 +223,13 @@ export const SERVICES: ServiceDefinition[] = [
     slug: 'networking',
     navTitle: 'Networking',
     title: 'Networking & Connectivity',
-    tagline: 'High-performance connectivity across African markets, with guaranteed SLAs.',
+    tagline: 'High-performance connectivity across African markets, with agreed SLAs.',
     icon: 'Network',
     color: '#10B981',
     overview: {
       heading: 'Connectivity that actually holds up across borders',
       paragraphs: [
-        'High-performance SD-WAN, MPLS, and fibre connectivity, deployed and centrally managed across multiple African countries — with guaranteed SLAs, not best-effort promises.',
+        'High-performance SD-WAN, MPLS, and fibre connectivity, deployed and centrally managed across all your sites — with agreed SLAs, not best-effort promises.',
         'Legacy point-to-point links that worked for a single-country footprint routinely fail to scale cleanly across a multi-country retail, branch, or site network. We design for that reality from the outset.',
       ],
     },
@@ -251,7 +251,7 @@ export const SERVICES: ServiceDefinition[] = [
       { title: 'Branch Network Failover Redesign', category: 'Network Resilience', desc: 'A resilience redesign introducing automatic failover across branch sites, cutting connectivity-related downtime.', scope: ['Failover architecture', 'Link redundancy', 'SLA monitoring'] },
     ],
     faq: [
-      { q: 'Can you manage connectivity across multiple African countries?', a: 'Yes — multi-country delivery with centralised management is a core part of our network offering.' },
+      { q: 'Can you manage connectivity across multiple sites?', a: 'Yes — multi-site delivery with centralised management is a core part of our network offering.' },
       { q: 'What happens if a site’s primary link goes down?', a: 'Our resilient architecture includes automatic failover between links to keep sites online through local outages.' },
       { q: 'Do you offer guaranteed uptime commitments?', a: 'Yes — our network services are delivered against contracted SLAs, not best-effort connectivity.' },
       { q: 'Can you replace our existing MPLS network with SD-WAN?', a: 'Yes — this is one of our most common engagements, typically delivered as a phased rollout to minimise disruption.' },

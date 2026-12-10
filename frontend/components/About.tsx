@@ -79,8 +79,8 @@ export default function About() {
                 <div className="absolute bottom-4 left-4 flex items-center gap-2.5 rounded-control border border-white/10 bg-[#2D1580]/80 px-4 py-2.5 backdrop-blur-md">
                   <span aria-hidden="true" className="h-2 w-2 flex-shrink-0 animate-pulse rounded-full bg-emerald-500 shadow-[0_0_8px_#10B981]" />
                   <div>
-                    <span className="block text-xs font-bold text-white">Secure Global Platform</span>
-                    <small className="text-[10px] text-white/60">99.9% uptime guaranteed</small>
+                    <span className="block text-xs font-bold text-white">Secure, Managed Platforms</span>
+                    <small className="text-[10px] text-white/60">Designed, deployed &amp; supported by FlowTech</small>
                   </div>
                 </div>
               </div>

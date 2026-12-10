@@ -21,7 +21,7 @@ export default function CTA() {
             <span className="bg-gradient-to-r from-brand-400 to-sky-400 bg-clip-text text-transparent">your business?</span>
           </h2>
           <p className="mx-auto mb-10 max-w-xl text-base leading-relaxed text-white/70">
-            Join 500+ organisations across Africa who trust FlowTech for their mission-critical ICT infrastructure. Our team is ready for a no-obligation consultation.
+            Partner with a proudly South African, Level 1 B-BBEE ICT team with over 20 years of experience. Our team is ready for a no-obligation consultation.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <Button href="#contact" size="lg" icon={<Calendar size={16} />}>Schedule a Demo</Button>
