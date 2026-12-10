@@ -11,7 +11,6 @@ import Offerings       from '@frontend/components/Offerings'
 import CEOStatement     from '@frontend/components/CEOStatement'
 import WhyChooseUs      from '@frontend/components/WhyChooseUs'
 import FeaturedProjects from '@frontend/components/FeaturedProjects'
-import Testimonials     from '@frontend/components/Testimonials'
 import CTA              from '@frontend/components/CTA'
 import Newsletter       from '@frontend/components/Newsletter'
 import Contact          from '@frontend/components/Contact'
@@ -33,7 +32,6 @@ export default function Home() {
       <Industries />
       <Purpose />
       <FeaturedProjects />
-      <Testimonials />
       <CTA />
       <Newsletter />
       <Contact />
