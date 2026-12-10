@@ -5,6 +5,6 @@ export default function robots(): MetadataRoute.Robots {
     rules: [
       { userAgent: '*', allow: '/', disallow: ['/dashboard', '/portal', '/login', '/api'] },
     ],
-    sitemap: 'https://www.flowtech.africa/sitemap.xml',
+    sitemap: `${(process.env.SITE_URL ?? 'https://flowtech.africa').replace(/\/+$/, '')}/sitemap.xml`,
   }
 }

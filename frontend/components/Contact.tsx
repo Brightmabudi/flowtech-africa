@@ -188,6 +188,10 @@ export default function Contact() {
                   <Button type="submit" loading={loading} className="w-full">
                     {loading ? 'Sending...' : 'Send Message'}
                   </Button>
+                  <p className="mt-3 text-center text-[11px] leading-relaxed text-ink-400">
+                    We&apos;ll use your details only to respond to your enquiry. See our{' '}
+                    <a href="/privacy" className="font-medium text-brand-600 hover:underline">Privacy Policy</a>.
+                  </p>
                 </form>
               )}
             </div>

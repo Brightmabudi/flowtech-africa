@@ -231,6 +231,8 @@ export default function Footer() {
         <div className="mt-12 flex flex-col items-center gap-3 border-t border-white/[0.06] pt-7 sm:flex-row sm:justify-between lg:mt-16">
           <p className="text-center font-mono text-[11px] text-white/45 sm:text-left">
             &copy; {new Date().getFullYear()} FlowTech Africa (Pty) Ltd.<br className="sm:hidden" /> All Rights Reserved.
+            <span aria-hidden="true" className="mx-2 hidden sm:inline">·</span><br className="sm:hidden" />
+            <Link href="/privacy" className="text-white/60 underline-offset-2 transition-colors hover:text-white hover:underline">Privacy Policy</Link>
           </p>
 
           {/*

@@ -101,6 +101,10 @@ export default function CareersPage() {
                   {tip}
                 </li>
               ))}
+              <li className="mt-2 border-t border-brand-600/10 pt-3 text-xs leading-relaxed text-ink-400">
+                We keep CVs for up to 12 months to consider you for future roles. See our{' '}
+                <Link href="/privacy" className="font-medium text-brand-600 hover:underline">Privacy Policy</Link>.
+              </li>
             </ul>
           </motion.div>
         </Container>
