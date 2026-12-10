@@ -1,12 +1,35 @@
 import type { Metadata } from 'next'
-import { Space_Grotesk, Instrument_Sans, JetBrains_Mono } from 'next/font/google'
+import localFont from 'next/font/local'
 import '@frontend/styles/globals.css'
 import Loader       from '@frontend/components/Loader'
 import CustomCursor from '@frontend/components/CustomCursor'
 
-const displayFont    = Space_Grotesk({ subsets: ['latin'], weight: ['500','600','700'], variable: '--font-cabinet-grotesk' })
-const instrumentSans = Instrument_Sans({ subsets: ['latin'], weight: ['400','500','600'], style: ['normal','italic'], variable: '--font-instrument-sans' })
-const jetbrainsMono  = JetBrains_Mono({ subsets: ['latin'], weight: ['400','500'], variable: '--font-jetbrains-mono' })
+// Fonts are self-hosted from src/fonts (variable woff2, OFL-licensed, via Fontsource)
+// so builds never depend on downloading from Google Fonts. A failed download there
+// left the font variables empty and the whole site fell back to Times New Roman.
+const displayFont = localFont({
+  src: '../fonts/space-grotesk-latin-wght-normal.woff2',
+  weight: '300 700',
+  variable: '--font-cabinet-grotesk',
+  display: 'swap',
+  fallback: ['system-ui', 'Segoe UI', 'Arial', 'sans-serif'],
+})
+const instrumentSans = localFont({
+  src: [
+    { path: '../fonts/instrument-sans-latin-wght-normal.woff2', weight: '400 700', style: 'normal' },
+    { path: '../fonts/instrument-sans-latin-wght-italic.woff2', weight: '400 700', style: 'italic' },
+  ],
+  variable: '--font-instrument-sans',
+  display: 'swap',
+  fallback: ['system-ui', 'Segoe UI', 'Arial', 'sans-serif'],
+})
+const jetbrainsMono = localFont({
+  src: '../fonts/jetbrains-mono-latin-wght-normal.woff2',
+  weight: '100 800',
+  variable: '--font-jetbrains-mono',
+  display: 'swap',
+  fallback: ['ui-monospace', 'Consolas', 'monospace'],
+})
 
 export const metadata: Metadata = {
   title:       'FlowTech Africa - Your Business Solutions Partner',

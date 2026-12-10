@@ -9,9 +9,9 @@ const config: Config = {
   theme: {
     extend: {
       fontFamily: {
-        sans:    ["var(--font-instrument-sans)", ...defaultTheme.fontFamily.sans],
-        display: ["var(--font-cabinet-grotesk)", ...defaultTheme.fontFamily.sans],
-        mono:    ["var(--font-jetbrains-mono)", ...defaultTheme.fontFamily.mono],
+        sans:    ["var(--font-instrument-sans, system-ui)", ...defaultTheme.fontFamily.sans],
+        display: ["var(--font-cabinet-grotesk, system-ui)", ...defaultTheme.fontFamily.sans],
+        mono:    ["var(--font-jetbrains-mono, ui-monospace)", ...defaultTheme.fontFamily.mono],
       },
       colors: {
         background: "var(--background)",
