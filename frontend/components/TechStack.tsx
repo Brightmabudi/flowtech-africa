@@ -1,5 +1,5 @@
 'use client'
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import { Cloud, ShieldCheck, Database, Network, GitBranch } from 'lucide-react'
 import { Container, Section } from '@frontend/components/ui/Container'
 import SectionHeader from '@frontend/components/ui/SectionHeader'
@@ -28,7 +28,7 @@ export default function TechStack() {
 
         <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-5">
           {STACK.map(({ icon, color, title, items }, i) => (
-            <motion.div
+            <m.div
               key={title}
               initial={{ opacity: 0, y: 24 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -46,7 +46,7 @@ export default function TechStack() {
                   ))}
                 </div>
               </Card>
-            </motion.div>
+            </m.div>
           ))}
         </div>
       </Container>

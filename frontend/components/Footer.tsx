@@ -2,7 +2,7 @@
 import { useId, useState } from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
-import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
+import { AnimatePresence, m, useReducedMotion } from 'framer-motion'
 import { MapPin, Phone, Mail, Clock, Award, ChevronDown, ArrowRight } from 'lucide-react'
 import { Container } from '@frontend/components/ui/Container'
 import { cn } from '@frontend/lib/cn'
@@ -105,7 +105,7 @@ function FooterColumn({ title, links, defaultOpen = false }: FooterColumnProps) 
       </button>
       <AnimatePresence initial={false}>
         {open && (
-          <motion.div
+          <m.div
             id={panelId}
             role="region"
             aria-labelledby={buttonId}
@@ -116,7 +116,7 @@ function FooterColumn({ title, links, defaultOpen = false }: FooterColumnProps) 
             className="overflow-hidden lg:hidden"
           >
             <div className="pt-4">{list}</div>
-          </motion.div>
+          </m.div>
         )}
       </AnimatePresence>
 
@@ -144,7 +144,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 gap-x-8 sm:grid-cols-2 lg:grid-cols-7 lg:gap-x-10">
 
           {/* Column 1 — Brand */}
-          <motion.div
+          <m.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.2 }}
@@ -165,30 +165,30 @@ export default function Footer() {
                 </span>
               ))}
             </div>
-          </motion.div>
+          </m.div>
 
           {/* Column 2 — Solutions */}
-          <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.3 }} transition={{ duration: 0.5, delay: 0.05 }} className="lg:col-span-1">
+          <m.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.3 }} transition={{ duration: 0.5, delay: 0.05 }} className="lg:col-span-1">
             <FooterColumn title="Solutions" links={SOLUTIONS} />
-          </motion.div>
+          </m.div>
 
           {/* Column 3 — Services */}
-          <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.3 }} transition={{ duration: 0.5, delay: 0.1 }} className="lg:col-span-1">
+          <m.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.3 }} transition={{ duration: 0.5, delay: 0.1 }} className="lg:col-span-1">
             <FooterColumn title="Services" links={SERVICES} />
-          </motion.div>
+          </m.div>
 
           {/* Column 4 — Company */}
-          <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.3 }} transition={{ duration: 0.5, delay: 0.15 }} className="lg:col-span-1">
+          <m.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.3 }} transition={{ duration: 0.5, delay: 0.15 }} className="lg:col-span-1">
             <FooterColumn title="Company" links={COMPANY} />
-          </motion.div>
+          </m.div>
 
           {/* Column 5 — Careers */}
-          <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.3 }} transition={{ duration: 0.5, delay: 0.2 }} className="lg:col-span-1">
+          <m.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.3 }} transition={{ duration: 0.5, delay: 0.2 }} className="lg:col-span-1">
             <FooterColumn title="Careers" links={CAREERS_LINKS} />
-          </motion.div>
+          </m.div>
 
           {/* Column 6 — Contact */}
-          <motion.div
+          <m.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.2 }}
@@ -223,7 +223,7 @@ export default function Footer() {
               Talk to Our Experts
               <ArrowRight size={15} aria-hidden="true" className="transition-transform duration-200 group-hover:translate-x-0.5" />
             </Link>
-          </motion.div>
+          </m.div>
 
         </div>
 

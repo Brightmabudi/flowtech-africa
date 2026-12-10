@@ -1,6 +1,6 @@
 'use client'
 import { type ReactNode } from 'react'
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import { ArrowRight } from 'lucide-react'
 import Card from './Card'
 import Badge from './Badge'
@@ -39,7 +39,7 @@ export default function ServiceCardGrid({ items, staggerMs = 120, showProgress =
             aria-valuemax={items.length}
             className="h-[3px] flex-1 overflow-hidden rounded-full bg-brand-600/10"
           >
-            <motion.div
+            <m.div
               animate={{ width: `${(visibleCount / items.length) * 100}%` }}
               transition={{ duration: 0.4 }}
               className="h-full rounded-full bg-gradient-to-r from-brand-600 to-sky-500"
@@ -50,7 +50,7 @@ export default function ServiceCardGrid({ items, staggerMs = 120, showProgress =
       )}
       <div ref={ref} className={cn('grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4', className)}>
         {items.map((item, i) => (
-        <motion.div
+        <m.div
           key={item.title}
           initial={{ opacity: 0, y: 24 }}
           animate={i < visibleCount ? { opacity: 1, y: 0 } : {}}
@@ -82,7 +82,7 @@ export default function ServiceCardGrid({ items, staggerMs = 120, showProgress =
               </a>
             )}
           </Card>
-        </motion.div>
+        </m.div>
         ))}
       </div>
     </>

@@ -3,6 +3,7 @@ import localFont from 'next/font/local'
 import '@frontend/styles/globals.css'
 import Loader       from '@frontend/components/Loader'
 import CustomCursor from '@frontend/components/CustomCursor'
+import MotionProvider from '@frontend/components/MotionProvider'
 
 // Fonts are self-hosted from src/fonts (variable woff2, OFL-licensed, via Fontsource)
 // so builds never depend on downloading from Google Fonts. A failed download there
@@ -61,7 +62,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       <body className="font-sans antialiased" style={{ overflowX: 'hidden', maxWidth: '100vw', position: 'relative' }}>
         <Loader />
         <CustomCursor />
-        {children}
+        <MotionProvider>{children}</MotionProvider>
       </body>
     </html>
   )

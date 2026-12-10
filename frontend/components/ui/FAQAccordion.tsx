@@ -1,6 +1,6 @@
 'use client'
 import { useId, useState } from 'react'
-import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
+import { AnimatePresence, m, useReducedMotion } from 'framer-motion'
 import { ChevronDown } from 'lucide-react'
 import { cn } from '@frontend/lib/cn'
 
@@ -38,7 +38,7 @@ export default function FAQAccordion({ items, className }: { items: FAQItem[]; c
             </h3>
             <AnimatePresence initial={false}>
               {isOpen && (
-                <motion.div
+                <m.div
                   id={panelId}
                   role="region"
                   aria-labelledby={buttonId}
@@ -49,7 +49,7 @@ export default function FAQAccordion({ items, className }: { items: FAQItem[]; c
                   className="overflow-hidden"
                 >
                   <p className="px-5 pb-4 text-sm leading-relaxed text-ink-500">{item.a}</p>
-                </motion.div>
+                </m.div>
               )}
             </AnimatePresence>
           </div>

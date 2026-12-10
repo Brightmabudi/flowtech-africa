@@ -1,5 +1,5 @@
 'use client'
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import {
   Clock, Award, Cloud, Code2, Cpu, ShieldCheck, LayoutGrid, Network, Headphones, TrendingUp, ArrowRight,
 } from 'lucide-react'
@@ -48,7 +48,7 @@ export default function WhyChooseUs() {
 
         <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-5">
           {REASONS.map(({ icon, color, title, desc }, i) => (
-            <motion.div
+            <m.div
               key={title}
               initial={{ opacity: 0, y: 28 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -72,12 +72,12 @@ export default function WhyChooseUs() {
               </div>
               <h3 className="relative mb-2 font-display text-[15px] font-bold leading-snug text-white">{title}</h3>
               <p className="relative text-[13px] leading-relaxed text-white/55">{desc}</p>
-            </motion.div>
+            </m.div>
           ))}
         </div>
 
         {/* Bottom CTA */}
-        <motion.div
+        <m.div
           initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.4 }}
@@ -91,7 +91,7 @@ export default function WhyChooseUs() {
           <Button href="#contact" size="lg" icon={<ArrowRight size={16} />} iconPosition="right">
             Talk to Our Experts
           </Button>
-        </motion.div>
+        </m.div>
       </Container>
     </Section>
   )

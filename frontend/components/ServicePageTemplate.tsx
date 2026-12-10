@@ -1,7 +1,7 @@
 'use client'
 import Link from 'next/link'
 import Image from 'next/image'
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import {
   ArrowLeft, ArrowRight, ArrowUpRight, CheckCircle2,
   Code, Sparkles, Cloud, Shield, Settings, Network, Boxes, BarChart3, Lightbulb,
@@ -43,7 +43,7 @@ export default function ServicePageTemplate({ service }: { service: ServiceDefin
           style={{ background: `radial-gradient(closest-side, ${service.color}22, ${service.color}00)` }}
         />
         <Container className="relative z-[1] grid items-center gap-10 lg:grid-cols-[1fr_1fr]">
-          <motion.div initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
+          <m.div initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
             <nav aria-label="Breadcrumb" className="mb-8 flex items-center gap-2 text-[13px] text-ink-400">
               <Link href="/" className="hover:text-brand-600">Home</Link>
               <span aria-hidden="true">/</span>
@@ -72,9 +72,9 @@ export default function ServicePageTemplate({ service }: { service: ServiceDefin
                 Explore the Service
               </Button>
             </div>
-          </motion.div>
+          </m.div>
 
-          <motion.div initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay: 0.1 }} className="relative mx-auto w-full max-w-[560px]">
+          <m.div initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay: 0.1 }} className="relative mx-auto w-full max-w-[560px]">
             <div className="overflow-hidden rounded-[28px] rounded-tl-[100px] shadow-brand-lg">
               <Image src="/images/workplace.webp" alt="" width={852} height={568} sizes="(min-width: 1024px) 560px, 100vw" priority className="h-[280px] w-full object-cover sm:h-[360px]" />
               <div className="absolute inset-0 rounded-[28px] rounded-tl-[100px]" style={{ background: `linear-gradient(135deg, ${service.color}30, transparent 60%)` }} />
@@ -82,14 +82,14 @@ export default function ServicePageTemplate({ service }: { service: ServiceDefin
             {HERO_ART[service.slug] && (
               <Image src={HERO_ART[service.slug]} alt="" aria-hidden="true" width={640} height={640} sizes="170px" className="absolute -bottom-8 -right-3 w-[150px] animate-[floatBadge_5s_ease-in-out_infinite] drop-shadow-[0_20px_30px_rgba(0,0,0,.3)] sm:w-[170px]" />
             )}
-          </motion.div>
+          </m.div>
         </Container>
       </section>
 
       {/* Overview */}
       <Section id="overview">
         <Container className="max-w-3xl">
-          <motion.div initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.3 }} transition={{ duration: 0.6 }}>
+          <m.div initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.3 }} transition={{ duration: 0.6 }}>
             <span className="mb-4 inline-flex items-center gap-2 font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-accent-600">Overview</span>
             <h2 className="mb-5 font-display text-[clamp(1.8rem,3vw,2.5rem)] font-bold leading-tight tracking-tight text-ink-950">
               {service.overview.heading}
@@ -97,7 +97,7 @@ export default function ServicePageTemplate({ service }: { service: ServiceDefin
             {service.overview.paragraphs.map((p, i) => (
               <p key={i} className="mb-4 text-base leading-relaxed text-ink-500 last:mb-0">{p}</p>
             ))}
-          </motion.div>
+          </m.div>
         </Container>
       </Section>
 
@@ -107,13 +107,13 @@ export default function ServicePageTemplate({ service }: { service: ServiceDefin
           <SectionHeader align="center" eyebrow="Benefits" title="Why It Matters" className="mx-auto" />
           <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {service.benefits.map(({ title, desc }, i) => (
-              <motion.div key={title} initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.3 }} transition={{ duration: 0.5, delay: i * 0.08 }}>
+              <m.div key={title} initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.3 }} transition={{ duration: 0.5, delay: i * 0.08 }}>
                 <Card topAccent className="h-full">
                   <CheckCircle2 size={20} className="mb-4 text-brand-600" style={{ color: service.color }} aria-hidden="true" />
                   <h3 className="mb-2 font-display text-sm font-bold text-ink-950">{title}</h3>
                   <p className="text-xs leading-relaxed text-ink-500">{desc}</p>
                 </Card>
-              </motion.div>
+              </m.div>
             ))}
           </div>
         </Container>
@@ -123,7 +123,7 @@ export default function ServicePageTemplate({ service }: { service: ServiceDefin
       <Section>
         <Container>
           <SectionHeader align="center" eyebrow="Technologies" title="What We Build With" className="mx-auto" />
-          <motion.div
+          <m.div
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.3 }}
@@ -133,7 +133,7 @@ export default function ServicePageTemplate({ service }: { service: ServiceDefin
             {service.technologies.map(tech => (
               <Badge key={tech} color={service.color}>{tech}</Badge>
             ))}
-          </motion.div>
+          </m.div>
         </Container>
       </Section>
 
@@ -143,7 +143,7 @@ export default function ServicePageTemplate({ service }: { service: ServiceDefin
           <SectionHeader align="center" eyebrow="Our Process" title="How We Deliver" className="mx-auto" />
           <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {service.process.map(({ step, title, desc }, i) => (
-              <motion.div key={step} initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.3 }} transition={{ duration: 0.5, delay: i * 0.1 }}>
+              <m.div key={step} initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.3 }} transition={{ duration: 0.5, delay: i * 0.1 }}>
                 <Card hoverLift={false} className="h-full">
                   <div
                     className="mb-4 flex h-10 w-10 items-center justify-center rounded-control font-mono text-xs font-bold"
@@ -154,7 +154,7 @@ export default function ServicePageTemplate({ service }: { service: ServiceDefin
                   <h3 className="mb-2 font-display text-sm font-bold text-ink-950">{title}</h3>
                   <p className="text-xs leading-relaxed text-ink-500">{desc}</p>
                 </Card>
-              </motion.div>
+              </m.div>
             ))}
           </div>
         </Container>
@@ -170,7 +170,7 @@ export default function ServicePageTemplate({ service }: { service: ServiceDefin
           />
           <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
             {service.caseStudies.map(({ title, category, desc, scope }, i) => (
-              <motion.div key={title} initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.3 }} transition={{ duration: 0.5, delay: i * 0.1 }}>
+              <m.div key={title} initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.3 }} transition={{ duration: 0.5, delay: i * 0.1 }}>
                 <Card topAccent className="h-full">
                   <Badge color={service.color} size="sm" className="mb-4">{category}</Badge>
                   <h3 className="mb-2 font-display text-lg font-bold text-ink-950">{title}</h3>
@@ -181,7 +181,7 @@ export default function ServicePageTemplate({ service }: { service: ServiceDefin
                     ))}
                   </ul>
                 </Card>
-              </motion.div>
+              </m.div>
             ))}
           </div>
         </Container>
@@ -198,7 +198,7 @@ export default function ServicePageTemplate({ service }: { service: ServiceDefin
       {/* Contact CTA */}
       <Section>
         <Container className="max-w-5xl">
-          <motion.div
+          <m.div
             initial={{ opacity: 0, scale: 0.97 }}
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
@@ -219,7 +219,7 @@ export default function ServicePageTemplate({ service }: { service: ServiceDefin
                 Explore Other Services
               </Button>
             </div>
-          </motion.div>
+          </m.div>
         </Container>
       </Section>
 

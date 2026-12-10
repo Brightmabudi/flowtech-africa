@@ -1,5 +1,5 @@
 'use client'
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import { Cloud, Shield, Network, BarChart3 } from 'lucide-react'
 import { Container, Section } from '@frontend/components/ui/Container'
 import SectionHeader from '@frontend/components/ui/SectionHeader'
@@ -45,7 +45,7 @@ export default function FeaturedProjects() {
 
         <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
           {PROJECTS.map(({ icon, color, category, title, desc, scope }, i) => (
-            <motion.div
+            <m.div
               key={title}
               initial={{ opacity: 0, y: 24 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -67,7 +67,7 @@ export default function FeaturedProjects() {
                   ))}
                 </ul>
               </Card>
-            </motion.div>
+            </m.div>
           ))}
         </div>
       </Container>

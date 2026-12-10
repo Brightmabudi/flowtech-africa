@@ -1,6 +1,6 @@
 'use client'
 
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import { ArrowLeft, MapPin, Briefcase, Send, FileText, Mail, CheckCircle2 } from 'lucide-react'
 import Link from 'next/link'
 import Footer from '@frontend/components/Footer'
@@ -37,7 +37,7 @@ export default function CareersPage() {
 
       <Section className="!pt-6">
         <Container>
-          <motion.div initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
+          <m.div initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
             <span className="mb-6 inline-flex items-center gap-2 rounded-full border border-brand-600/25 bg-brand-600/10 px-4 py-1.5 font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-brand-600">
               <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-brand-600" />
               Careers
@@ -59,13 +59,13 @@ export default function CareersPage() {
                 </span>
               ))}
             </div>
-          </motion.div>
+          </m.div>
         </Container>
       </Section>
 
       <Section className="!pt-0">
         <Container>
-          <motion.div
+          <m.div
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.3 }}
@@ -106,7 +106,7 @@ export default function CareersPage() {
                 <Link href="/privacy" className="font-medium text-brand-600 hover:underline">Privacy Policy</Link>.
               </li>
             </ul>
-          </motion.div>
+          </m.div>
         </Container>
       </Section>
 

@@ -1,5 +1,5 @@
 'use client'
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import { ArrowRight, Calendar } from 'lucide-react'
 import { Container, Section } from '@frontend/components/ui/Container'
 import Button from '@frontend/components/ui/Button'
@@ -8,7 +8,7 @@ export default function CTA() {
   return (
     <Section id="contact-cta">
       <Container className="max-w-5xl">
-        <motion.div
+        <m.div
           initial={{ opacity: 0, scale: 0.97 }}
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true }}
@@ -27,7 +27,7 @@ export default function CTA() {
             <Button href="#contact" size="lg" icon={<Calendar size={16} />}>Schedule a Demo</Button>
             <Button href="#solutions" variant="secondary" size="lg" icon={<ArrowRight size={15} />} iconPosition="right">View Our Solutions</Button>
           </div>
-        </motion.div>
+        </m.div>
       </Container>
     </Section>
   )

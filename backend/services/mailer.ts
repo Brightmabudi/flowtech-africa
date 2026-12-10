@@ -12,6 +12,8 @@ export interface MailInput {
   subject: string
   html: string
   attachments?: { filename: string; content: Buffer }[]
+  /** Images embedded in the email, referenced in the HTML as src="cid:<cid>". */
+  inlineImages?: { cid: string; filename: string; content: Buffer; fallbackUrl: string }[]
 }
 
 export function mailConfigured(): boolean {
@@ -28,6 +30,9 @@ export async function sendMail(mail: MailInput): Promise<void> {
   const apiKey = cleanEnv('RESEND_API_KEY')
 
   if (apiKey) {
+    // Resend path: point embedded images at their hosted copies instead.
+    let html = mail.html
+    for (const img of mail.inlineImages ?? []) html = html.split(`cid:${img.cid}`).join(img.fallbackUrl)
     const res = await fetch('https://api.resend.com/emails', {
       method: 'POST',
       headers: { Authorization: `Bearer ${apiKey}`, 'Content-Type': 'application/json' },
@@ -36,7 +41,7 @@ export async function sendMail(mail: MailInput): Promise<void> {
         to: mail.to,
         reply_to: mail.replyTo,
         subject: mail.subject,
-        html: mail.html,
+        html,
         attachments: mail.attachments?.map(a => ({ filename: a.filename, content: a.content.toString('base64') })),
       }),
     })
@@ -63,6 +68,9 @@ export async function sendMail(mail: MailInput): Promise<void> {
     replyTo: mail.replyTo,
     subject: mail.subject,
     html: mail.html,
-    attachments: mail.attachments,
+    attachments: [
+      ...(mail.attachments ?? []),
+      ...(mail.inlineImages ?? []).map(i => ({ filename: i.filename, content: i.content, cid: i.cid, contentType: 'image/png', contentDisposition: 'inline' as const })),
+    ],
   })
 }

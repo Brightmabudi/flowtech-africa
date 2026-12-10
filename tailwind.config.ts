@@ -17,7 +17,7 @@ const config: Config = {
         background: "var(--background)",
         foreground: "var(--foreground)",
 
-        // Slate Gray — neutral / secondary text (kept for existing /dashboard usage)
+        // Slate Gray — neutral / secondary text
         slate: {
           50:  "#F8FAFC",
           100: "#F1F5F9",

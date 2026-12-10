@@ -1,7 +1,7 @@
 'use client'
 import Link from 'next/link'
 import Image from 'next/image'
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import {
   ArrowLeft, ArrowRight,
   Code, Sparkles, Cloud, Shield, Settings, Network, Boxes, BarChart3, Lightbulb,
@@ -29,7 +29,7 @@ export default function ServicesIndexView() {
             Back to FlowTech Africa
           </Link>
           <div className="grid items-center gap-10 lg:grid-cols-2">
-            <motion.div initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
+            <m.div initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
               <span className="mb-4 inline-flex items-center gap-2 font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-accent-600">Our Services</span>
               <h1 className="mb-5 font-display text-[clamp(2.2rem,5vw,3.5rem)] font-bold leading-[1.08] tracking-tight text-ink-950">
                 Enterprise ICT, <span className="text-brand-600">end to end.</span>
@@ -37,13 +37,13 @@ export default function ServicesIndexView() {
               <p className="max-w-xl text-base leading-relaxed text-ink-500 sm:text-lg">
                 End-to-end digital solutions designed to optimise operations and deliver impactful outcomes, with local expertise and global standards.
               </p>
-            </motion.div>
-            <motion.div initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay: 0.1 }} className="relative mx-auto w-full max-w-[560px]">
+            </m.div>
+            <m.div initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay: 0.1 }} className="relative mx-auto w-full max-w-[560px]">
               <div className="overflow-hidden rounded-[28px] rounded-tl-[100px] shadow-brand-lg">
                 <Image src="/images/workplace.webp" alt="" width={852} height={568} sizes="(min-width: 1024px) 560px, 100vw" priority className="h-[260px] w-full object-cover sm:h-[320px]" />
               </div>
               <Image src="/images/network.webp" alt="" aria-hidden="true" width={640} height={543} sizes="150px" className="absolute -bottom-6 -right-3 w-[130px] animate-[floatBadge_5s_ease-in-out_infinite] drop-shadow-[0_20px_30px_rgba(0,0,0,.3)]" />
-            </motion.div>
+            </m.div>
           </div>
         </Container>
       </Section>
@@ -54,7 +54,7 @@ export default function ServicesIndexView() {
             {SERVICES.map((service, i) => {
               const Icon = ICONS[service.icon] ?? Code
               return (
-                <motion.div
+                <m.div
                   key={service.slug}
                   initial={{ opacity: 0, y: 24 }}
                   whileInView={{ opacity: 1, y: 0 }}
@@ -77,7 +77,7 @@ export default function ServicesIndexView() {
                       </span>
                     </Card>
                   </Link>
-                </motion.div>
+                </m.div>
               )
             })}
           </div>

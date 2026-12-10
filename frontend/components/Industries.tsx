@@ -1,5 +1,5 @@
 'use client'
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import { ArrowRight, Mountain, Landmark, ShoppingBag, Building2, HeartPulse, Radio, Factory, Zap } from 'lucide-react'
 import { Container, Section } from '@frontend/components/ui/Container'
 import SectionHeader from '@frontend/components/ui/SectionHeader'
@@ -30,7 +30,7 @@ export default function Industries() {
 
         <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {INDUSTRIES.map(({ icon, color, title, desc }, i) => (
-            <motion.div
+            <m.div
               key={title}
               initial={{ opacity: 0, y: 24 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -44,7 +44,7 @@ export default function Industries() {
                 <h3 className="mb-2 font-display text-sm font-bold text-ink-950">{title}</h3>
                 <p className="text-xs leading-relaxed text-ink-500">{desc}</p>
               </Card>
-            </motion.div>
+            </m.div>
           ))}
         </div>
 

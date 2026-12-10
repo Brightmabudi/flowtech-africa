@@ -1,6 +1,6 @@
 'use client'
 import { useId, useState } from 'react'
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import { MapPin, Phone, Mail, Clock } from 'lucide-react'
 import { Container, Section } from '@frontend/components/ui/Container'
 import SectionHeader from '@frontend/components/ui/SectionHeader'
@@ -59,7 +59,7 @@ export default function Contact() {
 
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-[1fr_1.2fr] lg:gap-14">
 
-          <motion.div initial={{ opacity: 0, x: -24 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, amount: 0.3 }} transition={{ duration: 0.6 }}>
+          <m.div initial={{ opacity: 0, x: -24 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, amount: 0.3 }} transition={{ duration: 0.6 }}>
             <p className="mb-7 text-[15px] leading-relaxed text-ink-500">
               We're here to help you build what's next. Request a quote, a full solution design, or a half-day Discovery Workshop to map your needs.
             </p>
@@ -97,9 +97,9 @@ export default function Contact() {
                 <span className="ml-auto text-[11px] text-ink-400">Block H, 92 Haymeadow Cres · Faerie Glen, Pretoria</span>
               </a>
             </div>
-          </motion.div>
+          </m.div>
 
-          <motion.div initial={{ opacity: 0, x: 24 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, amount: 0.3 }} transition={{ duration: 0.6, delay: 0.1 }}>
+          <m.div initial={{ opacity: 0, x: 24 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, amount: 0.3 }} transition={{ duration: 0.6, delay: 0.1 }}>
             <div className="rounded-card border border-brand-600/10 bg-white p-6 shadow-brand-md sm:p-10">
               <h3 className="mb-7 font-display text-xl font-bold tracking-tight text-ink-950">Send us a message</h3>
 
@@ -195,7 +195,7 @@ export default function Contact() {
                 </form>
               )}
             </div>
-          </motion.div>
+          </m.div>
 
         </div>
       </Container>

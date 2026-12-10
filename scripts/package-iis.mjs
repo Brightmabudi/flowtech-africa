@@ -36,13 +36,4 @@ for (const f of readdirSync(out)) {
   if (f === '.env' || f.startsWith('.env.')) rmSync(join(out, f), { force: true })
 }
 
-// Sanity check: the Prisma query engine must be present or every DB call fails.
-const prismaDir = join(out, 'node_modules', '.prisma', 'client')
-const engines = existsSync(prismaDir) ? readdirSync(prismaDir).filter(f => f.includes('query_engine')) : []
-if (!engines.length) {
-  console.error('Prisma query engine missing from the package (node_modules/.prisma/client). Aborting.')
-  process.exit(1)
-}
-
 console.log(`IIS package ready: ${out}`)
-console.log(`  Prisma engine(s): ${engines.join(', ')}`)

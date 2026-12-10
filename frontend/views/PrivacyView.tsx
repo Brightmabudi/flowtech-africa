@@ -40,16 +40,16 @@ const SECTIONS: { id: string; title: string; body: React.ReactNode }[] = [
         <ul>
           <li>
             <strong>Enquiries.</strong> When you use our contact form we collect your first and last name, email address,
-            phone number (optional), company size, the service you are interested in, and your message.
+            phone number (optional), company size, the service you are interested in, and your message. The form sends
+            these details to our team by email; this website does not store them in a database.
           </li>
           <li>
             <strong>Job applications.</strong> When you email us your CV we receive the CV and anything you include with it,
             such as your contact details, work history, qualifications and references.
           </li>
           <li>
-            <strong>Client portal and staff accounts.</strong> If you have an account, we hold your name, email address,
-            organisation, sign-in details (your password is stored only in encrypted, hashed form), and the documents,
-            registration requests and billing records linked to your account.
+            <strong>Clients.</strong> If you become a client, we hold the contact, contract and billing details needed to
+            deliver our services to you.
           </li>
           <li>
             <strong>Technical information.</strong> Like most websites, our web server automatically records your IP address,
@@ -67,7 +67,7 @@ const SECTIONS: { id: string; title: string; body: React.ReactNode }[] = [
       <ul>
         <li>To respond to your enquiry, prepare quotes and proposals, and arrange Discovery Workshops.</li>
         <li>To consider your application for a current or future role at FlowTech.</li>
-        <li>To provide and manage the services, documents and billing in your client account.</li>
+        <li>To provide, support and invoice the services we deliver to our clients.</li>
         <li>To keep our website, systems and your information secure, and to prevent fraud or misuse.</li>
         <li>To meet our legal, tax and regulatory obligations.</li>
       </ul>
@@ -93,8 +93,8 @@ const SECTIONS: { id: string; title: string; body: React.ReactNode }[] = [
         <p>We do not sell or rent your personal information. We share it only with:</p>
         <ul>
           <li>
-            <strong>Service providers who act for us</strong> (&ldquo;operators&rdquo; under POPIA), such as our database
-            hosting provider, our email provider, and the infrastructure that hosts this website. They may use your
+            <strong>Service providers who act for us</strong> (&ldquo;operators&rdquo; under POPIA), such as our email
+            provider (Microsoft 365) and the infrastructure that hosts this website. They may use your
             information only to provide their service to us and must keep it secure and confidential.
           </li>
           <li><strong>Our professional advisers</strong>, such as auditors and lawyers, where needed.</li>
@@ -108,10 +108,9 @@ const SECTIONS: { id: string; title: string; body: React.ReactNode }[] = [
     title: 'Information stored outside South Africa',
     body: (
       <p>
-        Our website database is hosted by a cloud provider in the European Union (Ireland), and our email services may store
-        information in other countries. As permitted by section 72 of POPIA, we only use providers in countries, or under
-        agreements, that give your information a level of protection substantially similar to POPIA. The EU&apos;s General Data
-        Protection Regulation (GDPR) provides such protection.
+        Our email and productivity services (Microsoft 365) may store information in data centres outside South Africa.
+        As permitted by section 72 of POPIA, we only use providers in countries, or under agreements, that give your
+        information a level of protection substantially similar to POPIA.
       </p>
     ),
   },
@@ -121,8 +120,8 @@ const SECTIONS: { id: string; title: string; body: React.ReactNode }[] = [
     body: (
       <p>
         We use appropriate technical and organisational measures to protect your information, including encrypted (HTTPS)
-        connections, hashed passwords, restricting access to authorised staff only (CVs and enquiries are visible only to
-        signed-in administrators), and choosing reputable service providers. If we become aware of a security compromise
+        connections, restricting access to enquiries and CVs to the staff who need them, and choosing reputable service
+        providers. If we become aware of a security compromise
         that affects your information, we will notify you and the Information Regulator as POPIA requires.
       </p>
     ),
@@ -144,9 +143,9 @@ const SECTIONS: { id: string; title: string; body: React.ReactNode }[] = [
     title: 'Cookies',
     body: (
       <p>
-        This website does not use advertising or tracking cookies, and we do not use third-party analytics. We set one
-        essential cookie only when you sign in to the client portal or staff dashboard; it keeps you signed in and is removed
-        when you sign out or it expires. Because it is strictly necessary, it does not require consent.
+        This website does not set any cookies, and we do not use advertising, tracking or third-party analytics. The map on
+        our contact section is provided by Google Maps, which may set its own cookies when it loads; see Google&apos;s privacy
+        policy for details.
       </p>
     ),
   },

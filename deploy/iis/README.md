@@ -1,13 +1,13 @@
 # Deploying FlowTech Africa on IIS (Windows Server)
 
-The site is a Next.js app with a Node.js server (API routes, dashboard, database),
-so IIS does not serve files itself. Microsoft's **HttpPlatformHandler** module starts
+The site is a Next.js app with a small Node.js server (pages plus the contact-form
+email API; there is no database), so IIS does not serve files itself. Microsoft's **HttpPlatformHandler** module starts
 `node server.js`, keeps it running, restarts it if it stops, and forwards every
 request to it. IIS still handles the domain, HTTPS certificate and logging.
 
 ```
 Browser ──HTTPS──► IIS (flowtech.africa, certificate) ──► node server.js (127.0.0.1, private port)
-                                                              └──► Supabase PostgreSQL / email
+                                                              └──► email (Microsoft 365 or Resend)
 ```
 
 ## 1. One-time server setup
@@ -27,9 +27,9 @@ Restart IIS after installing the modules: `iisreset`.
 
 ## 2. Build the package
 
-Build on a **64-bit Windows** machine (your PC or the server). The database engine
-(Prisma) and image library (sharp) are compiled for the OS they are built on, so a
-package built on Mac/Linux will not run on Windows Server.
+Build on a **64-bit Windows** machine (your PC or the server). The image library
+(sharp) is compiled for the OS it is built on, so a package built on Mac/Linux will
+not run on Windows Server.
 
 ```powershell
 npm ci
@@ -68,14 +68,11 @@ every redeploy. Run this in an **Administrator** PowerShell, once per setting,
 replacing the value:
 
 ```powershell
-& "$env:windir\system32\inetsrv\appcmd.exe" set config "FlowTech Africa" -section:system.webServer/httpPlatform /+"environmentVariables.[name='DATABASE_URL',value='postgresql://...']" /commit:apphost
+& "$env:windir\system32\inetsrv\appcmd.exe" set config "FlowTech Africa" -section:system.webServer/httpPlatform /+"environmentVariables.[name='EMAIL_TO',value='enquiries@flowtech.africa']" /commit:apphost
 ```
 
 | Setting | What it is |
 |---|---|
-| `DATABASE_URL` | Supabase **transaction pooler** string (port 6543, ends `?pgbouncer=true`) |
-| `DIRECT_URL` | Supabase **session/direct** string (port 5432) |
-| `SESSION_SECRET` | Long random string for dashboard logins (at least 32 characters) |
 | `SITE_URL` | `https://flowtech.africa` (used for share previews and email logos) |
 | `EMAIL_FROM` | Mailbox the enquiry emails are sent from |
 | `EMAIL_TO` | Where enquiries go, comma-separated |
@@ -83,11 +80,10 @@ replacing the value:
 | `SMTP_HOST`, `SMTP_PORT` | Optional; default `smtp.office365.com` / `587` |
 | `RESEND_API_KEY` | Optional; if set, emails go via Resend instead of SMTP |
 
-Special characters in passwords inside the database URLs must be URL-encoded
-(`@` → `%40`, `#` → `%23`). Restart the site after changing settings.
+Restart the site after changing settings.
 
 To change a value later, remove it first:
-`... /-"environmentVariables.[name='DATABASE_URL']" /commit:apphost`, then add it again.
+`... /-"environmentVariables.[name='EMAIL_TO']" /commit:apphost`, then add it again.
 
 ## 6. HTTPS
 
@@ -119,11 +115,13 @@ that points at the Azure address.
 ## 8. Check it
 
 - Browse to `https://flowtech.africa`: home page, `/careers`, `/services`.
-- Submit the contact form; check the enquiry appears in the dashboard and the email arrives.
+- Submit the contact form and check the email arrives in the `EMAIL_TO` inbox.
 - If the site shows **HTTP 502.3** or doesn't start, read the newest file in
   `C:\inetpub\flowtech-africa\logs\`. Common causes: Node not at
-  `C:\Program Files\nodejs\node.exe`, missing settings, or the database unreachable.
-- The server must be able to reach Supabase outbound on ports **6543** and **5432**.
+  `C:\Program Files\nodejs\node.exe`, or missing settings.
+- If the contact form says it couldn't send, check the email settings and that the
+  server can reach `smtp.office365.com` on port **587** (or `api.resend.com` on 443).
+  Microsoft 365 must allow SMTP sign-in ("Authenticated SMTP") for the sending mailbox.
 
 ## Updating the site
 

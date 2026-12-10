@@ -1,5 +1,5 @@
 'use client'
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import { Clock, Award, Banknote, Monitor } from 'lucide-react'
 import { Container, Section } from '@frontend/components/ui/Container'
 import StatTile from '@frontend/components/ui/StatTile'
@@ -17,7 +17,7 @@ export default function Stats() {
       <Container>
         <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {STATS.map((s, i) => (
-            <motion.div
+            <m.div
               key={s.label}
               initial={{ opacity: 0, y: 24 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -25,7 +25,7 @@ export default function Stats() {
               transition={{ duration: 0.6, delay: i * 0.1 }}
             >
               <StatTile {...s} />
-            </motion.div>
+            </m.div>
           ))}
         </div>
       </Container>

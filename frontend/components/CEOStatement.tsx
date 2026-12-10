@@ -1,6 +1,6 @@
 'use client'
 import Image from 'next/image'
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import { Quote, ShieldCheck, TrendingUp, HeartHandshake } from 'lucide-react'
 import { Container, Section } from '@frontend/components/ui/Container'
 import SectionHeader from '@frontend/components/ui/SectionHeader'
@@ -16,7 +16,7 @@ export default function CEOStatement() {
     <Section bg="tint" id="ceo-statement">
       <Container>
         <div className="grid grid-cols-1 items-start gap-12 lg:grid-cols-2 lg:gap-20">
-          <motion.figure
+          <m.figure
             initial={{ opacity: 0, x: -32 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, amount: 0.3 }}
@@ -34,13 +34,13 @@ export default function CEOStatement() {
               <span className="text-sm text-ink-500">CEO of FlowTech Africa</span>
               </div>
             </figcaption>
-          </motion.figure>
+          </m.figure>
 
           <div>
             <SectionHeader eyebrow="Our Core Values" title="What we stand for" className="!mb-8 md:!mb-8" />
             <ul className="flex flex-col gap-4">
               {VALUES.map(({ icon, color, title, desc }, i) => (
-                <motion.li
+                <m.li
                   key={title}
                   initial={{ opacity: 0, y: 20 }}
                   whileInView={{ opacity: 1, y: 0 }}
@@ -59,7 +59,7 @@ export default function CEOStatement() {
                     <h3 className="font-display text-base font-bold text-ink-950">{title}</h3>
                     <p className="mt-1 text-sm leading-relaxed text-ink-500">{desc}</p>
                   </div>
-                </motion.li>
+                </m.li>
               ))}
             </ul>
           </div>

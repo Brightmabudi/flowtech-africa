@@ -1,6 +1,6 @@
 'use client'
 import { useEffect, useState } from 'react'
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import { Pause, Play } from 'lucide-react'
 
 const PARTNERS = [
@@ -27,7 +27,7 @@ export default function Partners() {
       aria-label="Technology partners"
       className="border-y border-brand-600/10 bg-white py-16"
     >
-      <motion.div
+      <m.div
         initial={{ opacity: 0 }}
         whileInView={{ opacity: 1 }}
         viewport={{ once: true }}
@@ -50,7 +50,7 @@ export default function Partners() {
             {playing ? <Pause size={12} aria-hidden="true" /> : <Play size={12} aria-hidden="true" />}
           </button>
         )}
-      </motion.div>
+      </m.div>
 
       <div className="group overflow-hidden py-5">
         <div

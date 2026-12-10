@@ -1,7 +1,17 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { sendMail, mailConfigured, missingMailConfig } from '@backend/services/mailer'
 import { cleanEnv } from '@backend/services/env-clean'
-import { prisma } from '@backend/services/db'
+import { readFileSync } from 'node:fs'
+import path from 'node:path'
+
+// The logo is embedded in the email itself (cid: image), so it shows even if the
+// website is offline or moves. White version, for the purple email header.
+const EMAIL_LOGO_CID = 'flowtech-logo'
+let logoCache: Buffer | null = null
+function emailLogo() {
+  logoCache ??= readFileSync(path.join(process.cwd(), 'public', 'email-logo.png'))
+  return { cid: EMAIL_LOGO_CID, filename: 'flowtech-logo.png', content: logoCache, fallbackUrl: `${(cleanEnv('SITE_URL') ?? 'https://flowtech.africa').replace(/\/+$/, '')}/email-logo.png` }
+}
 
 const VALID_COMPANY_SIZES = ['1 - 50 employees', '51 - 200 employees', '201 - 1000 employees', '1000+ employees']
 const VALID_SERVICES = [
@@ -88,31 +98,16 @@ export async function POST(req: NextRequest) {
   const service = body.service!.trim()
   const message = body.message!.trim()
 
-  // ── 2. Save to database (must succeed before we report success) ────────
-  let enquiry
-  try {
-    enquiry = await prisma.contactEnquiry.create({
-      data: { firstName, lastName, email, phone, companySize, serviceInterest: service, message },
-    })
-  } catch (error) {
-    console.error('[contact] Failed to save enquiry to database:', error)
-    const msgLines = String((error as Error)?.message ?? '').split(String.fromCharCode(10)).map(l => l.trim()).filter(Boolean)
-    const lastLine = msgLines.find(l => /^error/i.test(l)) ?? msgLines[msgLines.length - 1] ?? ''
-    const detail = `${(error as { code?: string })?.code ?? 'ERROR'}: ${lastLine.slice(0, 120)}`
-    return NextResponse.json({ success: false, error: `Failed to submit your enquiry. Please try again. (${detail})` }, { status: 500 })
-  }
-
-  // ── 3. Send email notification (best-effort — enquiry is already saved) ─
+  // Enquiries are delivered by email only (no database). The email is the record,
+  // so we only report success once it has actually been sent; otherwise the visitor
+  // is told straight away and given another way to reach us.
+  const FAILURE_MESSAGE = "Sorry, we couldn't send your message right now. Please try again shortly, or email us at michellef@flowtech.africa or call 012 881 1930."
   const from = cleanEnv('EMAIL_FROM') ?? ''
   const to = (cleanEnv('EMAIL_TO') ?? '').split(',').map(a => a.trim()).filter(Boolean)
 
   if (!mailConfigured() || !to.length) {
-    console.error('[contact] Missing email environment variables:', missingMailConfig().join(', '))
-    return NextResponse.json({
-      success: true,
-      data: { id: enquiry.id },
-      warning: 'Your enquiry was received, but our notification email is temporarily unavailable. Our team will still see it.',
-    })
+    console.error('[contact] Email is not configured; missing:', missingMailConfig().join(', '))
+    return NextResponse.json({ success: false, error: FAILURE_MESSAGE }, { status: 503 })
   }
 
   const safeFirstName = escapeHtml(firstName)
@@ -124,8 +119,8 @@ export async function POST(req: NextRequest) {
   const safeMessage = escapeHtml(message).replace(/\n/g, '<br/>')
 
   const html = '<div style="font-family:Arial,sans-serif;max-width:600px;margin:0 auto;background:#F0EDF8;padding:32px 16px">'
-    + '<div style="background:linear-gradient(135deg,#08050F,#1A0A38);border-radius:20px 20px 0 0;padding:36px 40px;text-align:center">'
-    + '<img src="' + (cleanEnv('SITE_URL') ?? 'https://flowtech.africa').replace(/\/+$/, '') + '/logo-light.png" alt="FlowTech Africa" style="height:55px;width:auto;display:block;margin:0 auto 20px" />'
+    + '<div style="background-color:#2D1580;background:linear-gradient(135deg,#2D1580,#4A2AB0);border-radius:20px 20px 0 0;padding:36px 40px;text-align:center">'
+    + '<img src="cid:' + EMAIL_LOGO_CID + '" alt="FlowTech Africa" width="240" height="55" style="width:240px;max-width:100%;height:auto;display:block;margin:0 auto 20px;border:0" />'
     + '<h1 style="color:white;margin:0;font-size:22px;font-weight:700">New Website Enquiry</h1>'
     + '<p style="color:rgba(255,255,255,0.5);margin:8px 0 0;font-size:13px">Submitted via FlowTech Africa website</p>'
     + '</div>'
@@ -143,7 +138,7 @@ export async function POST(req: NextRequest) {
     + '<p style="margin:0;color:#2D1A4A;font-size:14px;line-height:1.8">' + safeMessage + '</p>'
     + '</div>'
     + '<div style="text-align:center;margin-bottom:28px">'
-    + '<a href="mailto:' + safeEmail + '?subject=Re: Your FlowTech Africa Enquiry" style="display:inline-block;background:linear-gradient(135deg,#2D1580,#5B35D5);color:white;padding:14px 32px;border-radius:10px;text-decoration:none;font-size:14px;font-weight:700">Reply to ' + safeFirstName + ' &rarr;</a>'
+    + '<a href="mailto:' + safeEmail + '?subject=Re: Your FlowTech Africa Enquiry" style="display:inline-block;background-color:#5B35D5;background:linear-gradient(135deg,#2D1580,#5B35D5);color:white;padding:14px 32px;border-radius:10px;text-decoration:none;font-size:14px;font-weight:700">Reply to ' + safeFirstName + ' &rarr;</a>'
     + '</div>'
     + '</div>'
     + '<div style="background:#08050F;border-radius:0 0 20px 20px;padding:28px 40px">'
@@ -166,17 +161,13 @@ export async function POST(req: NextRequest) {
       replyTo: email,
       subject: `New Enquiry from ${firstName} ${lastName} - ${service}`,
       html,
+      inlineImages: [emailLogo()],
     })
 
-    // ── 4. Return success ──────────────────────────────────────────────
-    return NextResponse.json({ success: true, data: { id: enquiry.id } })
+    return NextResponse.json({ success: true })
   } catch (error) {
-    // Enquiry is already safely stored — the email failure does not lose it.
-    console.error('[contact] SMTP send failed (enquiry was still saved):', error)
-    return NextResponse.json({
-      success: true,
-      data: { id: enquiry.id },
-      warning: 'Your enquiry was received, but we could not send the notification email. Our team can still see it on the dashboard.',
-    })
+    // Full details go to the server log only.
+    console.error('[contact] Sending the enquiry email failed:', error)
+    return NextResponse.json({ success: false, error: FAILURE_MESSAGE }, { status: 502 })
   }
 }

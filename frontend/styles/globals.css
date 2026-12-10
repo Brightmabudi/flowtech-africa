@@ -215,3 +215,8 @@ body:has(a:hover,button:hover) .cur-ring { width: 52px; height: 52px; border-col
 @media (max-width: 768px) {
   .max-w-7xl { padding-left: 16px !important; padding-right: 16px !important; }
 }
+
+/* Deferred rendering for long pages (see HomeView). `auto` makes the browser
+   remember a section's real size once it has rendered. */
+.cv-auto { content-visibility: auto; contain-intrinsic-size: auto var(--cv-m, 1200px); }
+@media (min-width: 1024px) { .cv-auto { contain-intrinsic-size: auto var(--cv-d, 1000px); } }

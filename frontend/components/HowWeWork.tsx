@@ -1,5 +1,5 @@
 'use client'
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import { Container, Section } from '@frontend/components/ui/Container'
 import GradientCTABanner from '@frontend/components/ui/GradientCTABanner'
 
@@ -14,7 +14,7 @@ export default function HowWeWork() {
     <Section id="approach">
       <Container>
         <div className="mb-16 grid grid-cols-1 items-center gap-10 lg:mb-20 lg:grid-cols-2 lg:gap-16">
-          <motion.div initial={{ opacity: 0, x: -32 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, amount: 0.3 }} transition={{ duration: 0.65 }}>
+          <m.div initial={{ opacity: 0, x: -32 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, amount: 0.3 }} transition={{ duration: 0.65 }}>
             <span className="mb-3.5 inline-flex items-center gap-2 font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-accent-600">
               A Solutions Driven Company
             </span>
@@ -25,11 +25,11 @@ export default function HowWeWork() {
             <p className="text-base leading-relaxed text-ink-500">
               FlowTech Africa is a solutions driven company. We believe in understanding our client requirements first, and only then do we propose a suitable solution. We have structured our company to provide both product-solutions and services-solutions.
             </p>
-          </motion.div>
+          </m.div>
 
           <div className="flex flex-col gap-3">
             {STEPS.map(({ step, label, color }, i) => (
-              <motion.div
+              <m.div
                 key={step}
                 initial={{ opacity: 0, x: 32 }}
                 whileInView={{ opacity: 1, x: 0 }}
@@ -45,7 +45,7 @@ export default function HowWeWork() {
                 </div>
                 <div className="font-display text-sm font-semibold text-ink-950">{label}</div>
                 <span aria-hidden="true" className="ml-auto h-1.5 w-1.5 flex-shrink-0 rounded-full" style={{ background: color }} />
-              </motion.div>
+              </m.div>
             ))}
           </div>
         </div>

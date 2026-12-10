@@ -1,6 +1,6 @@
 'use client'
 import Image from 'next/image'
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import { CheckCircle } from 'lucide-react'
 import { Container, Section } from '@frontend/components/ui/Container'
 
@@ -29,14 +29,14 @@ export default function About() {
         />
         <div className="absolute inset-0 bg-gradient-to-br from-[#2D1580]/85 via-brand-600/70 to-sky-500/30" />
         <div className="absolute inset-0 flex flex-col items-center justify-center px-6 text-center sm:px-16">
-          <motion.div initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
+          <m.div initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
             <span className="mb-4 inline-flex items-center gap-2 font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-accent-400">About FlowTech Africa</span>
             <h2 className="mb-4 font-display text-[clamp(2rem,4vw,3.5rem)] font-bold leading-none tracking-tight text-white">Digital Business Transformation</h2>
             <p className="mx-auto max-w-[680px] text-[clamp(.95rem,1.5vw,1.1rem)] italic leading-relaxed text-white/70">
               Every valley shall be exalted, and every mountain and hill shall be made low: and the crooked shall be made straight, and the rough places plain.
             </p>
             <p className="mt-2 font-mono text-[13px] text-white/50">Isaiah 40:4</p>
-          </motion.div>
+          </m.div>
         </div>
       </div>
 
@@ -44,7 +44,7 @@ export default function About() {
         <Container>
 
           <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-20">
-            <motion.div initial={{ opacity: 0, x: -32 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, amount: 0.3 }} transition={{ duration: 0.65 }}>
+            <m.div initial={{ opacity: 0, x: -32 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, amount: 0.3 }} transition={{ duration: 0.65 }}>
               <span className="mb-4 inline-flex items-center gap-2 font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-accent-600">Who We Are</span>
               <h3 className="mb-5 font-display text-[clamp(1.8rem,3vw,2.5rem)] font-bold leading-tight tracking-tight text-ink-950">
                 A specialist development company with over 20 years of ICT experience
@@ -63,9 +63,9 @@ export default function About() {
                   </div>
                 ))}
               </div>
-            </motion.div>
+            </m.div>
 
-            <motion.div initial={{ opacity: 0, x: 32 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, amount: 0.3 }} transition={{ duration: 0.65, delay: 0.1 }}>
+            <m.div initial={{ opacity: 0, x: 32 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, amount: 0.3 }} transition={{ duration: 0.65, delay: 0.1 }}>
               <div className="relative mb-4 overflow-hidden rounded-panel shadow-brand-lg">
                 <Image
                   src="/images/workplace.webp"
@@ -84,7 +84,7 @@ export default function About() {
                   </div>
                 </div>
               </div>
-            </motion.div>
+            </m.div>
           </div>
 
         </Container>

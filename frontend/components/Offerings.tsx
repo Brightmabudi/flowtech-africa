@@ -1,7 +1,7 @@
 'use client'
 import { useState } from 'react'
 import Image from 'next/image'
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import { Brain, Cloud, LayoutGrid, ShieldCheck, Network, Server, KeyRound, Briefcase, Check } from 'lucide-react'
 import { Container, Section } from '@frontend/components/ui/Container'
 import SectionHeader from '@frontend/components/ui/SectionHeader'
@@ -50,7 +50,7 @@ export default function Offerings() {
             })}
           </div>
 
-          <motion.div
+          <m.div
             key={category.title}
             role="tabpanel"
             id="offering-panel"
@@ -91,7 +91,7 @@ export default function Offerings() {
                 </li>
               ))}
             </ul>
-          </motion.div>
+          </m.div>
         </div>
       </Container>
     </Section>

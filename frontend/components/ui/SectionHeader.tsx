@@ -1,6 +1,6 @@
 'use client'
 import { type ReactNode } from 'react'
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import { cn } from '@frontend/lib/cn'
 
 interface SectionHeaderProps {
@@ -14,7 +14,7 @@ interface SectionHeaderProps {
 
 export default function SectionHeader({ eyebrow, title, subtitle, align = 'left', dark = false, className }: SectionHeaderProps) {
   return (
-    <motion.div
+    <m.div
       initial={{ opacity: 0, y: 24 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.3 }}
@@ -39,6 +39,6 @@ export default function SectionHeader({ eyebrow, title, subtitle, align = 'left'
           {subtitle}
         </p>
       )}
-    </motion.div>
+    </m.div>
   )
 }

@@ -1,6 +1,6 @@
 'use client'
 import Link from 'next/link'
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import { ArrowLeft, User, Link2, Mail, Info } from 'lucide-react'
 import Footer from '@frontend/components/Footer'
 import { Container, Section } from '@frontend/components/ui/Container'
@@ -48,7 +48,7 @@ export default function LeadershipView() {
             <ArrowLeft size={16} aria-hidden="true" />
             Back to FlowTech Africa
           </Link>
-          <motion.div initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }} className="text-center">
+          <m.div initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }} className="text-center">
             <span className="mb-4 inline-flex items-center gap-2 font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-accent-600">Our Team</span>
             <h1 className="mb-5 font-display text-[clamp(2.2rem,5vw,3.5rem)] font-bold leading-[1.08] tracking-tight text-ink-950">
               Leadership &amp; Team
@@ -56,7 +56,7 @@ export default function LeadershipView() {
             <p className="mx-auto max-w-xl text-base leading-relaxed text-ink-500 sm:text-lg">
               The people behind FlowTech Africa&apos;s delivery — from executive leadership to the engineers and support staff who keep client systems running.
             </p>
-          </motion.div>
+          </m.div>
 
           <div className="mx-auto mt-8 flex max-w-xl items-start gap-3 rounded-control border border-accent-500/20 bg-accent-500/[0.06] p-4 text-left">
             <Info size={18} className="mt-0.5 flex-shrink-0 text-accent-600" aria-hidden="true" />
@@ -79,7 +79,7 @@ export default function LeadershipView() {
               </div>
               <div className={`grid grid-cols-1 gap-5 sm:grid-cols-2 ${members.length >= 3 ? 'lg:grid-cols-3' : ''}`}>
                 {members.map((member, i) => (
-                  <motion.div
+                  <m.div
                     key={member.id}
                     initial={{ opacity: 0, y: 24 }}
                     whileInView={{ opacity: 1, y: 0 }}
@@ -87,7 +87,7 @@ export default function LeadershipView() {
                     transition={{ duration: 0.5, delay: Math.min(i * 0.08, 0.4) }}
                   >
                     <TeamCard member={member} />
-                  </motion.div>
+                  </m.div>
                 ))}
               </div>
             </Container>

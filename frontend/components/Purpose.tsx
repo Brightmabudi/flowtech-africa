@@ -1,5 +1,5 @@
 'use client'
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import { Heart, Target, Flame, Star, CheckCircle } from 'lucide-react'
 import { Container, Section } from '@frontend/components/ui/Container'
 import SectionHeader from '@frontend/components/ui/SectionHeader'
@@ -23,7 +23,7 @@ export default function Purpose() {
     <Section id="purpose">
       <Container>
 
-        <motion.div initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.2 }} transition={{ duration: 0.7 }} className="mb-16 lg:mb-20">
+        <m.div initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.2 }} transition={{ duration: 0.7 }} className="mb-16 lg:mb-20">
           <div className="relative overflow-hidden rounded-panel bg-gradient-to-br from-[#2D1580] to-brand-600">
             <div aria-hidden="true" className="absolute inset-0" style={{ backgroundImage: 'linear-gradient(rgba(91,53,213,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(91,53,213,.07) 1px,transparent 1px)', backgroundSize: '40px 40px' }} />
             <div aria-hidden="true" className="pointer-events-none absolute left-[15%] top-[2%] h-[400px] w-[400px]" style={{ background: 'radial-gradient(closest-side, rgba(91,53,213,0.15), rgba(91,53,213,0))' }} />
@@ -50,7 +50,7 @@ export default function Purpose() {
               </div>
             </div>
           </div>
-        </motion.div>
+        </m.div>
 
         <SectionHeader
           align="center"
@@ -62,7 +62,7 @@ export default function Purpose() {
 
         <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {PILLARS.map(({ icon, color, title, desc }, i) => (
-            <motion.div key={title} initial={{ opacity: 0, y: 28 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.3 }} transition={{ duration: 0.5, delay: i * 0.1 }}>
+            <m.div key={title} initial={{ opacity: 0, y: 28 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.3 }} transition={{ duration: 0.5, delay: i * 0.1 }}>
               <Card topAccent className="h-full">
                 <div className="mb-4 flex h-[52px] w-[52px] items-center justify-center rounded-control" style={{ background: `${color}15`, border: `1px solid ${color}25`, color }} aria-hidden="true">
                   {icon}
@@ -70,7 +70,7 @@ export default function Purpose() {
                 <h3 className="mb-3 font-display text-base font-bold text-ink-950">{title}</h3>
                 <p className="text-sm leading-relaxed text-ink-500">{desc}</p>
               </Card>
-            </motion.div>
+            </m.div>
           ))}
         </div>
 
